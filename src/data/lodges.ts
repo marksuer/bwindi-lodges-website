@@ -39,9 +39,9 @@ export const lodges: Lodge[] = [
     sector: 'Buhoma',
     budget: 'Luxury',
     shortDescription:
-      'An elegant luxury lodge on the edge of Bwindi forest in the Buhoma sector, offering spacious suites with private verandas and forest views.',
+      'A refined luxury lodge on the banks of the Munyaga River in the Buhoma sector, with 14 elegantly appointed suites and a spa just minutes from the park entrance.',
     description:
-      'Mahogany Springs Lodge sits on a gentle hillside overlooking the Munyaga River, just a short walk from the Buhoma gorilla trekking trailhead. The lodge blends contemporary comfort with an authentic African bush atmosphere, featuring handcrafted wooden furniture, locally woven textiles and floor-to-ceiling windows that frame the surrounding rainforest.\n\nAccommodation is spread across spacious stand-alone suites, each with a private veranda, en-suite bathroom with hot rain shower, and views over the river valley toward the forested slopes of Bwindi. The main lodge houses a restaurant serving international and Ugandan cuisine, a well-stocked bar with an open fireplace, and a lounge area ideal for relaxing after a day of trekking.\n\nThe lodge is committed to sustainable tourism and works closely with the local Buhoma community on conservation and education projects. Its proximity to the park entrance makes it one of the most conveniently located luxury options for gorilla trekking in the Buhoma sector.',
+      'Mahogany Springs Lodge occupies a lush riverside setting on the banks of the Munyaga River, overlooking Bwindi Impenetrable National Park in the Buhoma sector. For over a decade the lodge has offered guests a blend of privacy and comfort in one of the most spectacular settings near the park — just two minutes by car or a short walk from the Buhoma gorilla trekking trailhead.\n\nFourteen suites — twelve Superior Deluxe and two Premium Deluxe — are spread across the landscaped grounds, each with panoramic valley views, private verandas and lush surrounding gardens. The interiors combine handcrafted wooden furniture with locally woven textiles and floor-to-ceiling windows that frame the rainforest canopy. A dedicated spa offers post-trek treatments, and the main lodge houses a restaurant, well-stocked bar with open fireplace, and a lounge for unwinding after a day in the forest.\n\nThe lodge maintains strong ties with the local Buhoma community and the Ride4aWoman social enterprise, supporting conservation and women\'s empowerment programmes. Its riverbank position means the sounds of flowing water and forest birds provide a constant natural soundtrack.',
     image: '/images/lodges/mahogany-springs-lodge.jpg',
     gallery: [
       '/images/lodges/mahogany-springs-lodge-1.jpg',
@@ -58,9 +58,15 @@ export const lodges: Lodge[] = [
     },
     roomTypes: [
       {
-        name: 'Deluxe Suite',
+        name: 'Superior Deluxe Suite',
         description:
-          'Spacious stand-alone suite with king-size bed, private veranda, en-suite bathroom with rain shower and views over the Munyaga River valley.',
+          'Spacious stand-alone suite with king or twin beds, private veranda, en-suite bathroom with rain shower and panoramic views over the Munyaga River valley.',
+        maxGuests: 2,
+      },
+      {
+        name: 'Premium Deluxe Suite',
+        description:
+          'The lodge\'s finest accommodation with enhanced furnishings, king-size bed, generous living area, en-suite bathroom with bathtub and rain shower, and the best valley views.',
         maxGuests: 2,
       },
       {
@@ -69,18 +75,13 @@ export const lodges: Lodge[] = [
           'Two interconnected rooms with a shared veranda, ideal for families. Includes one king-size bed and two single beds.',
         maxGuests: 4,
       },
-      {
-        name: 'Honeymoon Suite',
-        description:
-          'Premium suite positioned for maximum privacy with a four-poster king bed, outdoor bathtub and panoramic forest views.',
-        maxGuests: 2,
-      },
     ],
     dining:
       'The restaurant serves a daily changing menu of three-course dinners, hearty breakfasts and packed lunches for trekking days. Cuisine blends international favourites with Ugandan specialities using locally sourced ingredients. Vegetarian, vegan and dietary requirements are catered for with advance notice. The bar stocks a selection of wines, spirits, Ugandan beers and fresh juices.',
     amenities: [
       'WiFi in main lodge',
       'Restaurant & Bar',
+      'Spa & wellness treatments',
       'Hot water (24-hour)',
       'Laundry service',
       'Gift shop',
@@ -92,6 +93,7 @@ export const lodges: Lodge[] = [
     ],
     activities: [
       'Gorilla trekking',
+      'Spa treatments',
       'Nature walks',
       'Bird watching',
       'Batwa cultural experience',
@@ -267,9 +269,9 @@ export const lodges: Lodge[] = [
     sector: 'Buhoma',
     budget: 'Mid-range',
     shortDescription:
-      'A comfortable mid-range lodge perched on a hillside with panoramic views of the Bwindi forest canopy, moments from the Buhoma trailhead.',
+      'An intimate lodge within Bwindi National Park itself, featuring ten individually designed treehouse-style chalets with uninterrupted forest views.',
     description:
-      'Buhoma Lodge occupies a prime hilltop position overlooking Bwindi Impenetrable National Park in the popular Buhoma sector. The lodge offers a perfect balance of comfort and value, with well-appointed cottages that feature en-suite bathrooms, comfortable beds and private balconies with sweeping views across the forest canopy to the distant mountains.\n\nThe main building houses a restaurant serving Ugandan and international cuisine, a cosy bar and a lounge with a wood-burning fireplace. The outdoor terrace is a favourite spot for sundowners, offering some of the best views in the Buhoma area. The lodge is community-owned and operated, ensuring that tourism revenue directly benefits local families.\n\nWith the Buhoma gorilla trekking registration point just a short walk downhill, the lodge is ideally situated for early morning treks. The surrounding gardens attract numerous bird species and the staff can arrange a variety of local excursions including nature walks, cultural visits and waterfall hikes.',
+      'Buhoma Lodge is one of only two lodges situated within the boundaries of Bwindi Impenetrable National Park, giving guests an unmatched sense of immersion in the rainforest. Ten individually designed chalets — built from locally sourced materials in a treehouse style — sit amongst the canopy with spectacular and uninterrupted views across the ancient forest.\n\nThe open-air lounge and bar look directly into the trees, and the restaurant serves traditional Ugandan cuisine alongside international dishes, with the lodge\'s soups drawing particular praise from returning guests. Complimentary post-trek massages help soothe tired muscles, and the staff provide full trekking support including packs, gloves, trekking poles, gaiters and rain ponchos.\n\nAs a community-owned and operated lodge, tourism revenue directly benefits local families. The lodge\'s position within the park means guests can walk to the Buhoma gorilla tracking meeting point in minutes, with trekking success rates exceeding ninety per cent. Free WiFi is available in the main lodge — a rarity in the Bwindi area.',
     image: '/images/lodges/buhoma-lodge.jpg',
     gallery: [
       '/images/lodges/buhoma-lodge-1.jpg',
@@ -286,41 +288,37 @@ export const lodges: Lodge[] = [
     },
     roomTypes: [
       {
-        name: 'Standard Cottage',
+        name: 'Treehouse Chalet',
         description:
-          'Cosy cottage with double or twin beds, en-suite bathroom with hot shower and a private balcony with forest views.',
+          'Individually designed chalet built from local materials with a treehouse feel, en-suite bathroom with hot shower and private balcony with forest views.',
         maxGuests: 2,
       },
       {
-        name: 'Superior Cottage',
+        name: 'Superior Chalet',
         description:
-          'Larger cottage with king-size bed, sitting area, en-suite bathroom with bathtub and shower, and a spacious balcony.',
+          'Larger chalet with enhanced furnishings, king-size bed, en-suite bathroom with bathtub and shower, and a spacious balcony over the canopy.',
         maxGuests: 2,
       },
       {
-        name: 'Family Cottage',
+        name: 'Family Chalet',
         description:
-          'Two-room cottage with a double bed and two single beds, en-suite bathroom and shared veranda, suitable for families.',
+          'Two-room chalet with a double bed and two single beds, en-suite bathroom and shared veranda, suitable for families.',
         maxGuests: 4,
-      },
-      {
-        name: 'Single Cottage',
-        description:
-          'Compact cottage designed for solo travellers with a single bed, en-suite bathroom and private balcony.',
-        maxGuests: 1,
       },
     ],
     dining:
-      'The lodge restaurant serves buffet-style breakfasts and set-menu three-course dinners featuring a mix of Ugandan and international dishes. Packed lunches are prepared for trekking days. Fresh vegetables come from local farms and the kitchen caters for vegetarian and other dietary needs with notice. The bar offers a selection of wines, beers, spirits and fresh fruit juices.',
+      'The restaurant serves buffet-style breakfasts and set-menu three-course dinners featuring a mix of Ugandan and international dishes — the soups are a particular highlight. Packed lunches are prepared for trekking days. Fresh vegetables come from local farms and the kitchen caters for vegetarian and other dietary needs with notice. The bar offers wines, beers, spirits and fresh fruit juices.',
     amenities: [
-      'WiFi in main lodge',
+      'Free WiFi in main lodge',
       'Restaurant & Bar',
       'Hot water',
+      'Complimentary post-trek massages',
+      'Trekking equipment provided',
       'Laundry service',
       'Fireplace lounge',
-      'Outdoor terrace with views',
-      'Gift shop',
-      'Complimentary tea & coffee',
+      'Open-air terrace with views',
+      'Boot cleaning service',
+      'Airstrip transfers',
       'Charging points in rooms',
     ],
     activities: [
@@ -333,18 +331,18 @@ export const lodges: Lodge[] = [
     ],
     bestFor: ['Couples', 'Solo travellers', 'Small groups', 'Value-conscious travellers'],
     pros: [
-      'Outstanding panoramic views over the Bwindi canopy',
+      'One of only two lodges located inside Bwindi National Park',
       'Community-owned lodge supporting local livelihoods',
-      'Close proximity to Buhoma trekking point',
-      'Good balance of comfort and value',
-      'Friendly and knowledgeable staff',
-      'Beautiful garden setting attracting forest birds',
+      'Complimentary post-trek massages and full trekking equipment provided',
+      'Free WiFi — rare in the Bwindi area',
+      'Individually designed treehouse-style chalets',
+      'Walking distance to the trekking point with 90%+ success rate',
     ],
     thingsToKnow: [
-      'The walk from the lodge to the trekking point is downhill (and uphill on return)',
-      'WiFi is limited to the main lodge area',
+      'Located inside the park — access involves a walk from the parking area',
+      'WiFi is available in the main lodge but can be slow',
       'Electricity may be intermittent; generator hours apply',
-      'Road access can be rough in the wet season',
+      'Minimum 2-3 nights recommended; overnight stay required before early-morning treks',
     ],
     featured: true,
     priceRange: '$180-$320 per night',
@@ -548,11 +546,13 @@ export const lodges: Lodge[] = [
     ],
     activities: [
       'Gorilla trekking',
-      'Community visits',
-      'Women\'s cooperative tours',
+      'Traditional cooking classes',
+      'Basket weaving workshops',
+      'Bakiga dance performances',
+      'Biking community tours',
+      'Women\'s cooperative visits',
       'Nature walks',
       'Bird watching',
-      'Coffee tours',
     ],
     bestFor: ['Budget travellers', 'Solo travellers', 'Socially conscious travellers', 'Backpackers'],
     pros: [
@@ -716,9 +716,9 @@ export const lodges: Lodge[] = [
     sector: 'Buhoma',
     budget: 'Mid-range',
     shortDescription:
-      'A well-established mid-range lodge in the Buhoma sector offering comfortable cottages and reliable service near the park entrance.',
+      'A thoughtfully redesigned lodge in the Buhoma sector featuring twelve forest-view "Nests" with private sunken tubs and an on-site wellness spa.',
     description:
-      'Silverback Lodge is a well-run mid-range property in the heart of the Buhoma sector, just a short walk from the gorilla trekking registration point. The lodge has been welcoming visitors for many years and has built a solid reputation for comfortable accommodation, good food and helpful staff who go the extra mile to ensure a memorable stay.\n\nAccommodation is in solid stone-and-timber cottages scattered through landscaped gardens on a hillside. Each cottage has an en-suite bathroom with hot water, comfortable bedding and a small veranda. The main lodge building features a restaurant with views over the valley, a bar and a reading lounge stocked with wildlife and birding reference books.\n\nSilverback Lodge is named after the magnificent dominant male gorillas that lead each family group, and the lodge\'s proximity to the forest means that birdsong and the sounds of the rainforest provide a constant natural soundtrack. It is a popular choice for visitors seeking reliable comfort at a fair price in the most accessible sector of Bwindi.',
+      'Silverback Lodge has been reimagined as a sanctuary of quiet luxury set within the Bwindi Impenetrable Forest at over 2,600 metres elevation. Clean lines, natural textures and soulfully crafted spaces honour local materials and Bakiga culture while providing contemporary comfort — the design philosophy prioritises authenticity over excess.\n\nTwelve guest rooms — called Nests — sit on a ridge top with panoramic views across the forest treetops. Each Nest features a private patio with a sunken tub offering hot or cold soaking options, floor-to-ceiling windows and thoughtful furnishings. The Wellnest Spa provides treatments immersed in the natural surroundings, and the forest-edge restaurant serves cuisine built on locally inspired flavours.\n\nThe lodge is managed by Marasa Africa and draws its staff from the surrounding community. Beyond gorilla trekking, Silverback arranges Batwa cultural encounters, guided birding walks covering over 350 species including nine Albertine Rift endemics, coffee experiences with local growers, and community trail visits. Access is via nearby Kihihi Airstrip, scenic overland routes through Uganda\'s highlands or direct helicopter arrival.',
     image: '/images/lodges/silverback-lodge.jpg',
     gallery: [
       '/images/lodges/silverback-lodge-1.jpg',
@@ -735,68 +735,59 @@ export const lodges: Lodge[] = [
     },
     roomTypes: [
       {
-        name: 'Standard Cottage',
+        name: 'Nest Room',
         description:
-          'Stone-and-timber cottage with double or twin beds, en-suite bathroom with hot shower, and a small veranda.',
+          'Ridge-top room with king or twin beds, floor-to-ceiling forest views, en-suite bathroom and a private patio with sunken tub.',
         maxGuests: 2,
       },
       {
-        name: 'Superior Cottage',
+        name: 'Family Nest',
         description:
-          'Larger cottage with king bed, seating area, en-suite bathroom with bathtub and shower, and a veranda with garden views.',
-        maxGuests: 2,
-      },
-      {
-        name: 'Family Cottage',
-        description:
-          'Spacious cottage with separate sleeping areas for adults and children, en-suite bathroom and a private veranda.',
+          'Spacious room with separate sleeping areas for adults and children, en-suite bathroom, private patio with sunken tub and forest views.',
         maxGuests: 4,
-      },
-      {
-        name: 'Single Cottage',
-        description:
-          'Compact cottage for solo travellers with a single bed, en-suite bathroom and veranda.',
-        maxGuests: 1,
       },
     ],
     dining:
-      'The restaurant serves a buffet breakfast with hot and cold options, packed lunches for trekking days and set-menu dinners featuring a blend of Ugandan and international cuisine. Fresh produce is sourced from local farms. The bar offers Ugandan beers, wines, spirits and soft drinks. Special dietary needs can be catered for with prior notice.',
+      'The forest-edge restaurant serves inspired cuisine using locally sourced ingredients, with a menu that blends Ugandan traditions and international techniques. Buffet breakfasts, packed lunches for trekking days and set-menu dinners are all available. The bar stocks premium wines, craft beers, spirits and fresh juices. Dietary requirements are catered for with prior notice.',
     amenities: [
-      'WiFi (limited)',
+      'Wellnest Spa',
       'Restaurant & Bar',
-      'Hot water',
+      'Private sunken tubs',
+      'Hot water (24-hour)',
+      'WiFi',
       'Laundry service',
-      'Reading lounge with wildlife books',
-      'Garden seating',
+      'Fireplaces & terraces',
       'Gift shop',
       'Charging points in rooms',
       'Free parking',
+      'Helicopter landing',
     ],
     activities: [
       'Gorilla trekking',
-      'Nature walks',
-      'Bird watching',
-      'Batwa cultural experience',
-      'Community visits',
-      'Waterfall hikes',
+      'Wellnest Spa treatments',
+      'Bird watching (350+ species, 9 Albertine Rift endemics)',
+      'Batwa cultural encounters',
+      'Coffee experience with local growers',
+      'Community trails & artisan visits',
+      'Guided forest walks',
     ],
-    bestFor: ['Couples', 'Families', 'Solo travellers', 'Small groups'],
+    bestFor: ['Couples', 'Honeymooners', 'Wellness seekers', 'Wildlife photographers'],
     pros: [
-      'Well-established with years of reliable service',
+      'Thoughtfully redesigned with contemporary quiet-luxury aesthetic',
+      'Private sunken tubs on every patio with forest views',
+      'On-site Wellnest Spa for post-trek recovery',
       'Close walk to Buhoma trekking registration point',
-      'Solid stone cottages are comfortable and weatherproof',
-      'Good restaurant with varied menu',
-      'Knowledgeable staff who assist with activity planning',
-      'Pleasant hillside gardens',
+      'Over 350 bird species including 9 Albertine Rift endemics',
+      'Helicopter access available alongside road and airstrip transfers',
     ],
     thingsToKnow: [
-      'WiFi is available but connectivity can be unreliable',
-      'Some cottages are uphill — request a lower cottage if mobility is a concern',
-      'Generator power operates on a schedule',
-      'Road access can be challenging in the wet season',
+      'At 2,600 m altitude, evenings can be cool — warm clothing recommended',
+      'WiFi is available but connectivity can be variable in this remote location',
+      'The lodge emphasises a digital detox and mindful experience',
+      'Road access requires a 4x4, especially in the wet season',
     ],
     featured: true,
-    priceRange: '$150-$280 per night',
+    priceRange: '$300-$550 per night',
     faq: [
       {
         question: 'How far is Silverback Lodge from the gorilla trekking point?',
@@ -832,7 +823,7 @@ export const lodges: Lodge[] = [
     shortDescription:
       'A well-appointed mid-range lodge in the Rushaga sector offering comfortable bandas with valley views and easy access to gorilla trekking.',
     description:
-      'Gorilla Valley Lodge is a charming mid-range property in the Rushaga sector, positioned on a slope with views across the cultivated valley toward the forested ridges of Bwindi Impenetrable National Park. The lodge offers a comfortable stay with a personal touch, run by a team that genuinely cares about guest experience and the local community.\n\nAccommodation is in well-built bandas (cottages) with thatched roofs, en-suite bathrooms and private verandas overlooking the valley. The interiors are simply but tastefully decorated with local textiles and wooden furniture. The central lodge building houses a restaurant, bar and lounge with a fireplace, providing a warm and welcoming space for meals and evening relaxation.\n\nThe lodge\'s location in the Rushaga sector provides access to several habituated gorilla families and the Batwa cultural trail. The surrounding landscape of terraced farms and banana plantations offers a scenic backdrop and opportunities for gentle walks through the community. The lodge supports local employment and sources food from nearby farms.',
+      'Gorilla Valley Lodge sits directly on the border of Bwindi Impenetrable Forest in the Rushaga sector — so close that mountain gorillas have been known to wander into the garden from the neighbouring forest. Twelve en-suite rooms are built on the steep slope to maximise the dramatic forest views, each with a private terrace looking out over the canopy and the distant Virunga volcanoes.\n\nThe rooms feature grass-thatch roofing, solar-heated hot water and comfortable beds, with interiors simply but tastefully decorated using local textiles and wooden furniture. The central lodge houses a restaurant, fully stocked bar and lounge, providing a warm space for meals and evening relaxation. Flexible board options — bed and breakfast, half board or full board — let guests choose the arrangement that suits them.\n\nThe Rushaga sector is home to the largest concentration of habituated gorilla families in Bwindi, and the lodge offers access to both standard gorilla trekking and the extended gorilla habituation experience. The surrounding landscape of terraced farms and banana plantations provides a scenic backdrop, while Batwa community visits and forest walks round out the activity programme.',
     image: '/images/lodges/gorilla-valley-lodge.jpg',
     gallery: [
       '/images/lodges/gorilla-valley-lodge-1.jpg',
@@ -896,12 +887,12 @@ export const lodges: Lodge[] = [
     ],
     bestFor: ['Couples', 'Families', 'Small groups', 'Nature lovers'],
     pros: [
-      'Beautiful valley views from every banda',
-      'Personal service from attentive staff',
+      'Directly borders the forest — gorillas occasionally visit the garden',
+      'Dramatic forest and volcano views from every room',
+      'Flexible board options (B&B, half or full board)',
       'Good access to Rushaga trekking with multiple gorilla families',
-      'Comfortable and well-maintained rooms',
-      'Locally sourced food and community support',
-      'Peaceful hillside setting',
+      'Gorilla habituation experience available',
+      'Peaceful setting with immersive forest sounds',
     ],
     thingsToKnow: [
       'WiFi is available in the main lodge only',
@@ -951,7 +942,7 @@ export const lodges: Lodge[] = [
     shortDescription:
       'An exclusive luxury lodge perched on a ridge above the Nkuringo sector with breathtaking views of the Virunga volcanoes and the Rift Valley.',
     description:
-      'Clouds Mountain Gorilla Lodge is one of the most spectacular lodges in the Bwindi region, occupying a dramatic ridgeline position above the Nkuringo sector at an altitude of over 1,900 metres. The views from the lodge are extraordinary, sweeping across the Bwindi forest canopy to the chain of Virunga volcanoes and the vast expanse of the Albertine Rift Valley.\n\nThe lodge features individually designed stone-and-thatch cottages, each with a private fireplace, en-suite bathroom with bathtub and rain shower, underfloor heating and panoramic floor-to-ceiling windows. The interiors blend contemporary African design with local Bakiga craftsmanship. The main lodge houses an elegant dining room, bar and a wraparound terrace that may offer the finest sundowner views in all of Uganda.\n\nClouds is operated by the Uganda Safari Company and is community-owned through a partnership with the Nkuringo community. Revenue from the lodge supports local conservation, education and healthcare initiatives. The Nkuringo gorilla trekking point is accessed via a scenic hike down through farmland and forest, or by vehicle on a winding road.',
+      'Clouds Mountain Gorilla Lodge occupies a dramatic position on Nteko Ridge above the Nkuringo sector, with panoramic views stretching across the Bwindi forest canopy to the chain of Virunga volcanoes and the vast Albertine Rift Valley. Built nearly two decades ago specifically for habitat protection and community conservation, the lodge remains one of the most visually spectacular properties in all of East Africa.\n\nSix one-bedroom stone cottages and two two-bedroom family cottages are individually designed with spacious living areas warmed by wood-burning fireplaces. Each is decorated with works by local artists and furnished with deep plush sofas, en-suite bathrooms with bathtub and rain shower, underfloor heating and panoramic windows. The main lodge chalet features five fireplaces, an elegant dining room, bar and a wraparound terrace. An organic kitchen garden allows guests to pick their own greens, and a massage spa set in a traditional wattle hut overlooks the forest.\n\nOperated by Wild Places Africa in partnership with the Nkuringo Community Conservation and Development Foundation, the lodge provides direct access to the Nkuringo gorilla family — whose trailhead sits just outside the property — as well as seven additional habituated families at nearby Rushaga via a short transfer.',
     image: '/images/lodges/clouds-mountain-gorilla-lodge.jpg',
     gallery: [
       '/images/lodges/clouds-mountain-gorilla-lodge-1.jpg',
@@ -991,23 +982,28 @@ export const lodges: Lodge[] = [
     amenities: [
       'WiFi in main lodge',
       'Restaurant & Bar',
+      'Massage spa (forest-view wattle hut)',
+      'Organic kitchen garden',
       'Hot water (24-hour)',
-      'Private fireplaces',
+      'Private fireplaces (5 in main lodge)',
       'Underfloor heating',
       'Bathtubs in every room',
+      'Personal butler service',
       'Laundry service',
       'Gift shop',
       'Sundowner terrace',
       'Binoculars provided',
       'Complimentary house drinks',
+      'Tea & coffee delivered to rooms',
     ],
     activities: [
-      'Gorilla trekking',
-      'Nature walks',
+      'Gorilla trekking (Nkuringo family trailhead at lodge)',
+      'Access to 7+ gorilla families at Rushaga',
+      'Nature walks & hiking trails',
       'Bird watching',
       'Batwa cultural trail',
-      'Community visits',
-      'Coffee tours',
+      'Organic garden visits (pick-your-own)',
+      'Massage spa treatments',
       'Volcano viewpoint hikes',
     ],
     bestFor: ['Couples', 'Honeymooners', 'Luxury seekers', 'Photographers'],
@@ -1065,9 +1061,9 @@ export const lodges: Lodge[] = [
     sector: 'Nkuringo',
     budget: 'Mid-range',
     shortDescription:
-      'A well-positioned mid-range lodge in the Nkuringo sector with stunning views, community roots and a welcoming atmosphere.',
+      'An award-winning eco-lodge on Nteko Ridge in the Nkuringo sector, with sweeping volcano views, a wellness spa and a commitment to carbon neutrality.',
     description:
-      'Nkuringo Bwindi Gorilla Lodge is a comfortable mid-range lodge in the Nkuringo sector of Bwindi, offering sweeping views over the Albertine Rift Valley and the distant Virunga volcanoes. The lodge has strong community connections and provides a warm, personal experience that larger luxury properties sometimes lack.\n\nAccommodation ranges from cottages to safari-style bandas, all with en-suite bathrooms, comfortable beds and private verandas. The main lodge houses a dining room serving wholesome meals, a bar and a lounge with a fireplace — a welcome gathering point on cool highland evenings. The garden grounds attract numerous bird species and offer peaceful spots for reading or enjoying the view.\n\nThe Nkuringo sector offers a more off-the-beaten-track trekking experience compared to the busier Buhoma sector. The terrain is more challenging, but the sense of adventure and the dramatic landscapes reward those willing to make the effort. The lodge is community-run and revenue supports local schools, health centres and conservation initiatives.',
+      'Nkuringo Bwindi Gorilla Lodge is an award-winning eco-retreat perched on Nteko Ridge at 2,161 metres above sea level, overlooking the Bwindi forest canopy, the Kashasha River Valley and the chain of Virunga volcanoes. Established in 2007, the lodge has evolved from a remote ridge-top campsite into a refined property that balances sustainability with comfort — operating as a carbon-neutral facility in a naturally mosquito-free highland environment.\n\nAccommodation ranges from Standard Garden Cottages and Deluxe Garden Cottages to spacious Luxury Forest Suites and two-bedroom Family Villas, all built from volcanic stone with African-inspired interiors. The Mist Spa offers wellness treatments after a day on the trails, and the restaurant serves African-inspired cuisine daily from early morning to late evening. Sundowner drinks on the ridge terrace with volcano views are a highlight.\n\nBeyond gorilla trekking, the lodge arranges golden monkey tracking, walking safaris, Batwa cultural forest experiences, volcano hiking, Lake Mutanda canoeing, coffee farm visits and cocktail masterclasses. The lodge has earned a TripAdvisor Travellers\' Choice Award and World Travel Awards recognition for its combination of eco-credentials, community impact and guest experience.',
     image: '/images/lodges/nkuringo-bwindi-gorilla-lodge.jpg',
     gallery: [
       '/images/lodges/nkuringo-bwindi-gorilla-lodge-1.jpg',
@@ -1084,69 +1080,74 @@ export const lodges: Lodge[] = [
     },
     roomTypes: [
       {
-        name: 'Standard Cottage',
+        name: 'Standard Garden Cottage',
         description:
-          'Stone cottage with double or twin beds, en-suite bathroom with hot shower and a veranda with valley views.',
+          'Volcanic stone cottage (38 m²) with double or twin beds, en-suite bathroom with hot shower and a garden-facing veranda.',
         maxGuests: 2,
       },
       {
-        name: 'Safari Banda',
+        name: 'Deluxe Garden Cottage',
         description:
-          'Thatched-roof banda with comfortable beds, en-suite bathroom and a rustic veranda.',
+          'Larger cottage (45 m²) with king or twin beds, two en-suite bathrooms, sitting area and a veranda with valley views.',
         maxGuests: 2,
       },
       {
-        name: 'Family Cottage',
+        name: 'Luxury Forest Suite',
         description:
-          'Two-room cottage with double bed and twin beds, en-suite bathroom and a shared veranda for families.',
+          'Spacious suite (90 m²) with king bed, separate living area, two en-suite bathrooms and panoramic forest and volcano views.',
+        maxGuests: 2,
+      },
+      {
+        name: 'Two-Bedroom Family Villa',
+        description:
+          'Two separate bedrooms with two en-suite bathrooms, shared living area and a veranda — ideal for families or small groups.',
         maxGuests: 4,
-      },
-      {
-        name: 'Budget Room',
-        description:
-          'Simple room with basic furnishings, en-suite bathroom and hot shower, ideal for budget-conscious travellers.',
-        maxGuests: 2,
       },
     ],
     dining:
-      'The lodge restaurant serves hearty buffet breakfasts, packed lunches for trekking days and set-menu dinners featuring Ugandan and international dishes. Fresh produce comes from local farms and the community garden. The bar offers beers, wines, soft drinks and warm beverages. Dietary needs are accommodated with advance notice.',
+      'The restaurant operates daily from 6 AM to 10 PM, serving African-inspired cuisine with locally sourced ingredients. Hearty breakfasts, packed lunches for trekking days and multi-course dinners are all available. The bar offers cocktails, wines, beers and warm beverages. Cocktail masterclass experiences can be arranged. Dietary needs are accommodated with advance notice.',
     amenities: [
-      'WiFi (limited)',
-      'Restaurant & Bar',
-      'Hot water',
+      'WiFi',
+      'Mist Spa & wellness',
+      'Restaurant & Bar (6 AM – 10 PM)',
+      'Hot water (24-hour)',
       'Fireplace lounge',
       'Laundry service',
-      'Garden & viewpoint',
+      'Sundowner terrace',
       'Free parking',
       'Charging points',
-      'Community gift shop',
+      'Secure credit card payments',
+      'Airport & accommodation transfers',
     ],
     activities: [
       'Gorilla trekking',
-      'Nature walks',
+      'Golden monkey tracking',
+      'Walking safaris & nature trails',
+      'Batwa cultural forest experience',
       'Bird watching',
-      'Batwa cultural trail',
-      'Community visits',
-      'Coffee tours',
-      'Volcano viewpoint hikes',
+      'Volcano hiking (Virunga peaks)',
+      'Lake Mutanda canoeing',
+      'Coffee farm experience',
+      'Cocktail masterclasses',
+      'Sundowner viewpoint experiences',
     ],
-    bestFor: ['Couples', 'Adventurous travellers', 'Solo travellers', 'Community-focused visitors'],
+    bestFor: ['Couples', 'Eco-conscious travellers', 'Adventure seekers', 'Honeymooners'],
     pros: [
-      'Stunning Rift Valley and volcano views',
-      'Community-owned with revenue supporting local projects',
-      'Less crowded Nkuringo sector for a more intimate trekking experience',
-      'Warm and personal hospitality',
-      'Range of room types to suit different budgets',
-      'Beautiful garden setting with excellent birding',
+      'Award-winning eco-lodge with carbon-neutral operations',
+      'Stunning 360-degree views of volcanoes, forest and Rift Valley',
+      'Mist Spa for post-trek wellness treatments',
+      'Wide range of room types from garden cottages to luxury suites',
+      'Mosquito-free altitude at 2,161 metres',
+      'Extensive activity programme beyond gorilla trekking',
     ],
     thingsToKnow: [
       'The Nkuringo trekking route involves steep terrain — good fitness is recommended',
-      'At altitude, evenings can be chilly — bring warm layers',
-      'WiFi is available but unreliable',
+      'At 2,161 m altitude, evenings can be chilly — bring warm layers',
+      'WiFi is available but speeds vary in this remote location',
       'The access road requires a 4x4 vehicle',
     ],
     featured: false,
-    priceRange: '$120-$250 per night',
+    priceRange: '$180-$450 per night',
     faq: [
       {
         question: 'Is the Nkuringo sector more challenging than Buhoma?',
@@ -1180,9 +1181,9 @@ export const lodges: Lodge[] = [
     sector: 'Rushaga',
     budget: 'Luxury',
     shortDescription:
-      'A refined luxury lodge in the Rushaga sector offering elegant cottages, fine dining and seamless gorilla trekking access.',
+      'A refined luxury lodge in the Rushaga sector with 21 rooms named after individual gorillas, just a five-minute walk from the trekking briefing point.',
     description:
-      'Gorilla Safari Lodge brings luxury and sophistication to the Rushaga sector of Bwindi Impenetrable National Park. The lodge is set on a gentle hillside with expansive views across the Rushaga valley toward the forested ridges of the park, combining contemporary comforts with the wild beauty of southwestern Uganda.\n\nAccommodation is in beautifully appointed cottages built from local stone and timber, each featuring an en-suite bathroom with bathtub and rain shower, a private balcony, fireplace and elegant furnishings inspired by African design. The main lodge is a striking open-plan structure housing the restaurant, bar and lounge, with floor-to-ceiling windows framing the landscape.\n\nThe Rushaga sector\'s abundance of habituated gorilla families makes it an excellent base for trekking, and the lodge provides a seamless experience from briefing through to post-trek celebrations. The staff are experienced, warm and attentive, and the kitchen produces some of the finest cuisine in the Bwindi area. The lodge also arranges gorilla habituation experiences for guests seeking a deeper encounter.',
+      'Gorilla Safari Lodge sits at the edge of Bwindi Impenetrable Forest in the Rushaga sector, offering luxury accommodation just a five-minute walk from the gorilla trekking briefing point. Managed by Crystal Lodges Uganda, the property features twenty-one rooms connected by cobbled pathways with wooden railings — each room named after an individual gorilla or gorilla family from the surrounding forest.\n\nThe main lodge houses a dining room, relaxation lounge, spa treatment room and bar, all designed to help guests unwind after hours on the forest trails. The interiors blend contemporary African design with locally sourced stone and timber, and private balconies frame the Rushaga valley and forested ridges beyond.\n\nThe Rushaga sector is home to the largest concentration of habituated gorilla families in Bwindi, and the lodge is one of the few properties offering access to both standard gorilla trekking and the extended gorilla habituation experience — a full-day programme allowing four hours with a gorilla family. Cultural tours to Batwa communities, mountain biking, guided forest treks to Bayenda Falls and community walks round out the activity programme.',
     image: '/images/lodges/gorilla-safari-lodge.jpg',
     gallery: [
       '/images/lodges/gorilla-safari-lodge-1.jpg',
@@ -1240,20 +1241,20 @@ export const lodges: Lodge[] = [
     ],
     activities: [
       'Gorilla trekking',
-      'Gorilla habituation experience',
-      'Batwa cultural trail',
-      'Nature walks',
-      'Bird watching',
-      'Community visits',
-      'Waterfall hikes',
+      'Gorilla habituation experience (4 hours)',
+      'Batwa cultural tours',
+      'Mountain biking',
+      'Forest trek to Bayenda Falls',
+      'Bird watching (23 endemic species)',
+      'Community walks',
     ],
     bestFor: ['Couples', 'Honeymooners', 'Luxury seekers', 'Wildlife enthusiasts'],
     pros: [
-      'Luxury accommodation in the gorilla-rich Rushaga sector',
-      'Very close to Rushaga trekking registration point',
-      'Excellent cuisine with bush dining option',
-      'Access to gorilla habituation experiences',
-      'Elegant design blending local and contemporary styles',
+      'Just a 5-minute walk to the trekking briefing point',
+      '21 rooms each named after individual gorillas',
+      'Access to both gorilla trekking and the extended habituation experience',
+      'On-site spa treatment room for post-trek recovery',
+      'Mountain biking and waterfall treks for active guests',
       'Attentive and professional staff',
     ],
     thingsToKnow: [
@@ -1304,7 +1305,7 @@ export const lodges: Lodge[] = [
     shortDescription:
       'A comfortable mid-range lodge in the high-altitude Ruhija sector, known for excellent birding and a more secluded gorilla trekking experience.',
     description:
-      'Ruhija Gorilla Lodge is the main accommodation option in the Ruhija sector of Bwindi, the park\'s highest and least-visited gorilla trekking area. The lodge sits at approximately 2,300 metres above sea level, surrounded by montane forest that is home to some of Bwindi\'s most sought-after bird species and two habituated gorilla families.\n\nThe lodge comprises a collection of wooden cabins with corrugated iron roofs, each equipped with en-suite bathrooms, hot water and comfortable beds. The style is functional rather than luxurious, but the rooms are warm and well-maintained — important at this altitude where temperatures can drop to single digits at night. The main lodge has a dining room, bar and lounge with a fireplace.\n\nRuhija is the sector of choice for serious birdwatchers, as the high-altitude forest harbours several Albertine Rift endemic species that are harder to find elsewhere. Gorilla trekking in Ruhija tends to involve higher-altitude forest walking and is generally quieter than Buhoma or Rushaga. The lodge provides a peaceful and remote base for exploring this less-touristed corner of Bwindi.',
+      'Ruhija Gorilla Lodge is a mid-range retreat in the heart of Bwindi\'s highest and least-visited gorilla trekking sector. Eight en-suite cottages sit at approximately 2,300 metres above sea level, surrounded by montane forest and offering views of the Virunga Mountain ranges and lush forest canopy — important bird habitat harbouring several Albertine Rift endemic species.\n\nAccommodation spans Deluxe Rooms, Standard Cottages and Family Cottages, all with en-suite bathrooms featuring flush toilets, overhead showers with hot and cold water, comfortable bedding, extra blankets and hot water bottles for cold highland nights. Select rooms feature fireplaces. The main lodge houses a restaurant with scenic dining overlooking the forest, a well-stocked bar with premium wines and beverages, and a gift shop.\n\nRuhija is the sector of choice for serious birdwatchers and for travellers seeking solitude — gorilla trekking here involves higher-altitude forest walking and is generally quieter than the busier Buhoma or Rushaga sectors. Two habituated gorilla families are available for trekking, and the Mubwindi Swamp trail is a highlight for birders seeking the elusive Grauer\'s Rush Warbler.',
     image: '/images/lodges/ruhija-gorilla-lodge.jpg',
     gallery: [
       '/images/lodges/ruhija-gorilla-lodge-1.jpg',
@@ -1321,28 +1322,22 @@ export const lodges: Lodge[] = [
     },
     roomTypes: [
       {
-        name: 'Standard Cabin',
+        name: 'Deluxe Room',
         description:
-          'Wooden cabin with double or twin beds, en-suite bathroom with hot shower and extra blankets for cool nights.',
+          'Spacious and elegantly furnished room with king or twin beds, en-suite bathroom with flush toilet and overhead shower, fireplace and forest views.',
         maxGuests: 2,
       },
       {
-        name: 'Superior Cabin',
+        name: 'Standard Cottage',
         description:
-          'Larger cabin with king bed, sitting area, en-suite bathroom and a small heater for chilly evenings.',
+          'Cosy cottage with double or twin beds, en-suite bathroom with hot shower, extra blankets and hot water bottles for cool highland nights.',
         maxGuests: 2,
       },
       {
-        name: 'Family Cabin',
+        name: 'Family Cottage',
         description:
-          'Two-room cabin with double bed and twin beds, en-suite bathroom, ideal for families.',
+          'Spacious cottage with multiple beds, shared living area, en-suite bathroom and extra blankets — ideal for families or small groups.',
         maxGuests: 4,
-      },
-      {
-        name: 'Single Cabin',
-        description:
-          'Compact cabin for solo travellers with a single bed, en-suite bathroom and hot water.',
-        maxGuests: 1,
       },
     ],
     dining:
@@ -1408,6 +1403,118 @@ export const lodges: Lodge[] = [
         question: 'Is Ruhija accessible year-round?',
         answer:
           'Yes, but the access road can be very challenging during the wet season (March-May and October-November). A 4x4 vehicle is essential at all times.',
+      },
+    ],
+  },
+  // ──────────────────────────────────────────────
+  // 13. Gorilla Bluff Lodge (Buhoma, Budget)
+  // ──────────────────────────────────────────────
+  {
+    slug: 'gorilla-bluff-lodge',
+    name: 'Gorilla Bluff Lodge',
+    sector: 'Buhoma',
+    budget: 'Budget',
+    shortDescription:
+      'A welcoming budget lodge on an elevated site in the Buhoma sector, offering forest views and warm Ugandan hospitality at an affordable price.',
+    description:
+      'Gorilla Bluff Lodge sits on a raised hillside in the Buhoma sector of Bwindi Impenetrable National Park, commanding open views across the dense forest canopy from its bar, dining terrace and guest rooms. Founded by local tourism pioneer Gordon Kwikiriza, the lodge was purpose-built to give budget-conscious travellers a clean, comfortable base within easy reach of the Buhoma gorilla trekking trailhead.\n\nRooms are spacious and simply furnished, each oriented to make the most of the forest panorama. The on-site restaurant blends international favourites with traditional Ugandan dishes prepared from locally sourced ingredients, and meals can be enjoyed indoors or on the terrace overlooking the treetops. A small library and lounge area provide a quiet retreat after a day in the forest.\n\nBeyond gorilla trekking, the lodge arranges community walks through nearby Bakiga and Batwa villages, guided nature walks through the surrounding forest — home to over 350 bird species — and regional safari excursions. Three comfortable safari vehicles are available for hire, and the team assists with gorilla trekking permits, airport transfers and onward travel planning.',
+    image: '/images/lodges/gorilla-bluff-lodge.jpg',
+    gallery: [
+      '/images/lodges/gorilla-bluff-lodge-1.jpg',
+      '/images/lodges/gorilla-bluff-lodge-2.jpg',
+      '/images/lodges/gorilla-bluff-lodge-3.jpg',
+      '/images/lodges/gorilla-bluff-lodge-4.jpg',
+    ],
+    location: {
+      lat: -1.0488,
+      lng: 29.6105,
+      altitude: '1,550 m',
+      distanceToGate: '800 m to Buhoma gate',
+      drivingTime: '25 min from Buhoma trading centre',
+    },
+    roomTypes: [
+      {
+        name: 'Standard Double Room',
+        description:
+          'Spacious room with double bed, en-suite bathroom with hot shower, mosquito net and a private area with forest views.',
+        maxGuests: 2,
+      },
+      {
+        name: 'Twin Room',
+        description:
+          'Comfortable room with two single beds, en-suite bathroom with hot shower and mosquito nets.',
+        maxGuests: 2,
+      },
+      {
+        name: 'Family Room',
+        description:
+          'Larger room with a double bed and a single bed, en-suite bathroom, suitable for families or small groups.',
+        maxGuests: 3,
+      },
+    ],
+    dining:
+      'The restaurant serves fresh, locally sourced meals blending international favourites with traditional Ugandan dishes. Breakfast includes eggs, fresh fruit, toast and Ugandan coffee or tea. Packed lunches are prepared for gorilla trekking days. Dinner features a set menu with dishes such as matooke, grilled meats, fresh vegetables and groundnut sauce. The bar stocks local beers, soft drinks and fresh juices. Vegetarian options are available on request.',
+    amenities: [
+      'Restaurant & Bar',
+      'Hot water',
+      'Room service',
+      'Mosquito nets',
+      'Library & lounge',
+      'Free parking',
+      'Safari vehicles for hire',
+      'Charging points',
+      'Airport transfers',
+      'Permit assistance',
+    ],
+    activities: [
+      'Gorilla trekking',
+      'Community walks (Bakiga & Batwa)',
+      'Nature & forest walks',
+      'Bird watching (350+ species)',
+      'Regional safari excursions',
+    ],
+    bestFor: ['Budget travellers', 'Solo travellers', 'Backpackers', 'First-time gorilla trekkers'],
+    pros: [
+      'Elevated position with panoramic forest views from rooms and terrace',
+      'Very affordable rates in the popular Buhoma sector',
+      'Helpful staff who assist with permits and transport',
+      'Good home-cooked food with local ingredients',
+      'Safari vehicles available for hire',
+      'Close proximity to Buhoma gorilla trekking trailhead',
+    ],
+    thingsToKnow: [
+      'Rooms are clean and functional but basic — this is a budget lodge',
+      'WiFi is not available',
+      'Electricity relies on generator and solar power',
+      'The access road can be muddy during the wet season',
+    ],
+    featured: false,
+    priceRange: '$40-$80 per night',
+    faq: [
+      {
+        question: 'How far is Gorilla Bluff Lodge from the Buhoma trekking point?',
+        answer:
+          'The lodge is approximately 800 metres from the Buhoma gorilla trekking registration point, about a 10-minute walk.',
+      },
+      {
+        question: 'Can the lodge help arrange gorilla trekking permits?',
+        answer:
+          'Yes, the lodge team can assist with sourcing gorilla trekking permits through the Uganda Wildlife Authority. Permits should be booked well in advance as they sell out quickly.',
+      },
+      {
+        question: 'Does the lodge offer airport transfers?',
+        answer:
+          'Yes, the lodge can arrange transfers from Kihihi or Kayonza airstrip, as well as road transfers from Entebbe or Kampala. Three safari vehicles are available.',
+      },
+      {
+        question: 'Is there hot water?',
+        answer:
+          'Yes, all rooms have en-suite bathrooms with hot water showers.',
+      },
+      {
+        question: 'Is Gorilla Bluff Lodge suitable for families?',
+        answer:
+          'Yes, the lodge has family rooms that can accommodate up to three guests. Note that children under 15 are not permitted on gorilla treks per Uganda Wildlife Authority regulations.',
       },
     ],
   },
