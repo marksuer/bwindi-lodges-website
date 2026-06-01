@@ -225,12 +225,12 @@ export default function PrivacyPage() {
               <p>
                 WhatsApp:{' '}
                 <a
-                  href="https://wa.me/256700000000"
+                  href="https://wa.me/256763463229"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-safari hover:underline"
                 >
-                  +256 700 000 000
+                  +256 763 463229
                 </a>
               </p>
             </div>

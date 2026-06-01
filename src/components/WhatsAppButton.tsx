@@ -27,7 +27,7 @@ export default function WhatsAppButton() {
 
       {/* Button */}
       <a
-        href="https://wa.me/256700000000?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
+        href="https://wa.me/256763463229?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
         target="_blank"
         rel="noopener noreferrer"
         onMouseEnter={() => setShowTooltip(true)}

@@ -177,7 +177,7 @@ export default function Footer() {
                   />
                 </svg>
                 <a
-                  href="https://wa.me/256700000000"
+                  href="https://wa.me/256763463229"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-cream/70 transition-colors duration-300 hover:text-sand"

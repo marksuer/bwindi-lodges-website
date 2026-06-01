@@ -53,7 +53,7 @@ export default function ImpressumPage() {
                 </a>
                 <br />
                 Phone: [Phone Number]<br />
-                WhatsApp: +256 700 000 000
+                WhatsApp: +256 763 463229
               </p>
             </div>
 

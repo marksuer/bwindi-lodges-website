@@ -283,12 +283,12 @@ export default function ContactPage() {
                   <div>
                     <p className="text-sm font-medium text-dark">WhatsApp</p>
                     <a
-                      href="https://wa.me/256700000000"
+                      href="https://wa.me/256763463229"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm text-safari hover:underline"
                     >
-                      +256 700 000 000
+                      +256 763 463229
                     </a>
                   </div>
                 </div>
@@ -326,7 +326,7 @@ export default function ContactPage() {
 
               {/* WhatsApp CTA */}
               <a
-                href="https://wa.me/256700000000?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
+                href="https://wa.me/256763463229?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 flex w-full items-center justify-center gap-2 rounded-lg bg-[#25D366] px-6 py-3 text-base font-medium text-white transition-colors hover:bg-[#1DA851]"

@@ -14,7 +14,7 @@ export default function CTASection() {
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
           <a
-            href="https://wa.me/256700000000?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
+            href="https://wa.me/256763463229?text=Hello%2C%20I%20am%20looking%20for%20lodge%20recommendations%20in%20Bwindi."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 rounded-full bg-forest px-8 py-3.5 text-sm font-semibold text-cream transition-all duration-300 hover:bg-olive hover:shadow-lg sm:px-10 sm:py-4 sm:text-base"

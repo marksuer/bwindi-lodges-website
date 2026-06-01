@@ -4,7 +4,7 @@ export const siteConfig = {
   altTagline: 'Find Your Perfect Bwindi Lodge.',
   domain: 'bwindi-lodges.com',
   url: 'https://www.bwindi-lodges.com',
-  whatsapp: '+256700000000',
+  whatsapp: '+256763463229',
   whatsappMessage: 'Hello, I am looking for lodge recommendations in Bwindi.',
   email: 'info@bwindi-lodges.com',
   description:
