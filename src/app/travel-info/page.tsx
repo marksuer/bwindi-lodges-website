@@ -106,7 +106,7 @@ export default function TravelInfoPage() {
 
       {/* Hero Banner */}
       <section className="relative bg-forest py-20">
-        <div className="absolute inset-0 bg-cover bg-center opacity-30" style={{ backgroundImage: "url('/images/hero-travel-info.jpg')" }} />
+        <img src="/images/hero-travel-info.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav className="mb-6 flex items-center gap-2 text-sm text-cream/60">
             <Link href="/" className="transition-colors hover:text-sand">
