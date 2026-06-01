@@ -51,7 +51,7 @@ const jsonLd = {
           name: 'Do luxury Bwindi lodges include gorilla trekking permits?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Some luxury lodges offer packages that include gorilla permits, but this varies. Always confirm with the lodge or your tour operator. The permit ($700 for foreign non-residents) is purchased separately through Uganda Wildlife Authority unless bundled in a package.',
+            text: 'Some luxury lodges offer packages that include gorilla permits, but this varies. Always confirm with the lodge or your tour operator. The permit ($800 for foreign non-residents) is purchased separately through Uganda Wildlife Authority unless bundled in a package.',
           },
         },
       ],
@@ -182,7 +182,7 @@ export default function LuxuryLodgesPage() {
               Do luxury Bwindi lodges include gorilla trekking permits?
             </summary>
             <p className="mt-3 text-dark/80">
-              Some luxury lodges offer packages that include gorilla permits, but this varies by property and season. Always confirm with the lodge or your tour operator. The standard permit fee is $700 for foreign non-residents and is purchased through the <Link href="/about-bwindi/gorilla-permits" className="text-safari hover:underline">Uganda Wildlife Authority</Link>.
+              Some luxury lodges offer packages that include gorilla permits, but this varies by property and season. Always confirm with the lodge or your tour operator. The standard permit fee is $800 for foreign non-residents and is purchased through the <Link href="/about-bwindi/gorilla-permits" className="text-safari hover:underline">Uganda Wildlife Authority</Link>.
             </p>
           </details>
         </div>

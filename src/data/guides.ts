@@ -40,7 +40,7 @@ export const guides: Guide[] = [
     seoTitle: 'Complete Guide to Gorilla Trekking in Bwindi 2025',
     metaDescription: 'Everything you need to know about gorilla trekking in Bwindi Impenetrable National Park — permits, costs, fitness, sectors, packing and what to expect on trek day.',
     category: 'gorilla-trekking',
-    quickAnswer: 'Gorilla trekking in Bwindi involves a guided hike into the rainforest to spend one hour observing a habituated mountain gorilla family. You need a permit ($700 USD), reasonable fitness, and appropriate clothing. Bwindi has four trekking sectors — Buhoma, Rushaga, Nkuringo and Ruhija — and is home to roughly half the world\'s remaining mountain gorillas.',
+    quickAnswer: 'Gorilla trekking in Bwindi involves a guided hike into the rainforest to spend one hour observing a habituated mountain gorilla family. You need a permit ($800 USD), reasonable fitness, and appropriate clothing. Bwindi has four trekking sectors — Buhoma, Rushaga, Nkuringo and Ruhija — and is home to roughly half the world\'s remaining mountain gorillas.',
     shortDescription: 'Everything you need to know about gorilla trekking in Bwindi — permits, fitness, what to expect, and how to prepare.',
     sections: [
       {
@@ -51,7 +51,7 @@ export const guides: Guide[] = [
       {
         id: 'permits-and-costs',
         title: 'Permits and Costs',
-        content: 'A gorilla trekking permit in Uganda costs $700 USD per person. This is a non-negotiable fee set by the Uganda Wildlife Authority (UWA) and is required for every person who treks. Permits are limited to eight visitors per gorilla family per day, making availability tight during peak season (June to September and December to February).\n\nPermits should be booked as far in advance as possible — ideally three to six months ahead for peak season. You can book directly through UWA or through a licensed tour operator. Your permit is allocated to a specific gorilla family and trekking sector, and you will be briefed at the sector\'s registration point on the morning of your trek.\n\nIn addition to the permit, budget for accommodation (from $40 to $1,500 per night depending on the lodge), transport to Bwindi (internal flights or an 8-10 hour drive from Entebbe), a porter ($15-20, highly recommended), and tips for guides and trackers.'
+        content: 'A gorilla trekking permit in Uganda costs $800 USD per person. This is a non-negotiable fee set by the Uganda Wildlife Authority (UWA) and is required for every person who treks. Permits are limited to eight visitors per gorilla family per day, making availability tight during peak season (June to September and December to February).\n\nPermits should be booked as far in advance as possible — ideally three to six months ahead for peak season. You can book directly through UWA or through a licensed tour operator. Your permit is allocated to a specific gorilla family and trekking sector, and you will be briefed at the sector\'s registration point on the morning of your trek.\n\nIn addition to the permit, budget for accommodation (from $40 to $1,500 per night depending on the lodge), transport to Bwindi (internal flights or an 8-10 hour drive from Entebbe), a porter ($15-20, highly recommended), and tips for guides and trackers.'
       },
       {
         id: 'four-trekking-sectors',
@@ -75,13 +75,13 @@ export const guides: Guide[] = [
       }
     ],
     faq: [
-      { question: 'How much does a gorilla trekking permit cost in Uganda?', answer: 'A gorilla trekking permit costs $700 USD per person. This fee is set by the Uganda Wildlife Authority and includes park entry, guide services and the one-hour gorilla viewing experience.' },
+      { question: 'How much does a gorilla trekking permit cost in Uganda?', answer: 'A gorilla trekking permit costs $800 USD per person. This fee is set by the Uganda Wildlife Authority and includes park entry, guide services and the one-hour gorilla viewing experience.' },
       { question: 'How far in advance should I book a permit?', answer: 'Book at least three to six months in advance for peak season (June-September, December-February). For low season, one to two months ahead is usually sufficient.' },
       { question: 'Is gorilla trekking safe?', answer: 'Yes. Habituated gorillas are accustomed to human presence, and you are accompanied by experienced rangers at all times. Serious incidents are extremely rare.' },
       { question: 'What is the success rate of seeing gorillas?', answer: 'The success rate is over 95%. Trackers locate the gorilla families before trekkers set out, so your guides know where to find them.' },
       { question: 'Can children go gorilla trekking?', answer: 'The minimum age for gorilla trekking in Uganda is 15 years. There are no exceptions to this rule, which is set by UWA to protect both children and gorillas.' }
     ],
-    summary: 'Gorilla trekking in Bwindi is a once-in-a-lifetime wildlife experience. With a $700 permit, moderate fitness and the right preparation, you can spend an hour with a habituated mountain gorilla family in one of Africa\'s most ancient rainforests. Book permits early, hire a porter, and prepare for an unforgettable encounter.',
+    summary: 'Gorilla trekking in Bwindi is a once-in-a-lifetime wildlife experience. With a $800 permit, moderate fitness and the right preparation, you can spend an hour with a habituated mountain gorilla family in one of Africa\'s most ancient rainforests. Book permits early, hire a porter, and prepare for an unforgettable encounter.',
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'sanctuary-gorilla-forest-camp', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['what-happens-gorilla-trekking-day', 'how-difficult-is-gorilla-trekking', 'gorilla-trekking-cost-uganda', 'what-to-pack-gorilla-trekking', 'best-time-to-visit-bwindi'],
     image: '/images/placeholder.svg',
@@ -219,7 +219,7 @@ export const guides: Guide[] = [
     ],
     faq: [
       { question: 'Can I go gorilla trekking in the rainy season?', answer: 'Yes, gorilla trekking operates year-round including during the rainy seasons. Trails are muddier but success rates remain above 95%. Good rain gear is essential.' },
-      { question: 'When are gorilla permits cheapest?', answer: 'The permit price is a fixed $700 USD year-round. However, some lodges offer lower accommodation rates during the wet seasons (March-May, October-November), reducing overall trip costs.' },
+      { question: 'When are gorilla permits cheapest?', answer: 'The permit price is a fixed $800 USD year-round. However, some lodges offer lower accommodation rates during the wet seasons (March-May, October-November), reducing overall trip costs.' },
       { question: 'What is the hottest month in Bwindi?', answer: 'February and March tend to be the warmest months. Daytime temperatures in the lower sectors (Buhoma) can reach 27 degrees C, though the forest canopy keeps things shaded.' }
     ],
     summary: 'The dry seasons (June-September and December-February) offer the best trekking conditions, but Bwindi rewards visitors year-round. Wet-season trips bring lush forests, fewer crowds, and easier permit availability. Book permits early for peak season, or embrace the rain for a more intimate experience.',
@@ -236,13 +236,13 @@ export const guides: Guide[] = [
     seoTitle: 'Uganda vs Rwanda Gorilla Trekking — Which Is Better? 2025',
     metaDescription: 'Compare gorilla trekking in Uganda and Rwanda — permit costs, trekking difficulty, accessibility, accommodation, and which country is right for your trip.',
     category: 'gorilla-trekking',
-    quickAnswer: 'Uganda offers gorilla permits at $700 (vs Rwanda\'s $1,500), more habituated families, and a wilder forest experience. Rwanda is more accessible from Kigali (2-3 hours to Volcanoes NP), has easier terrain, and offers a more polished tourism infrastructure. Both offer extraordinary gorilla encounters.',
+    quickAnswer: 'Uganda offers gorilla permits at $800 (vs Rwanda\'s $1,500), more habituated families, and a wilder forest experience. Rwanda is more accessible from Kigali (2-3 hours to Volcanoes NP), has easier terrain, and offers a more polished tourism infrastructure. Both offer extraordinary gorilla encounters.',
     shortDescription: 'A detailed comparison of gorilla trekking in Uganda and Rwanda — costs, terrain, accessibility, and experience.',
     sections: [
       {
         id: 'cost-comparison',
         title: 'Cost Comparison',
-        content: 'The most significant difference is permit price. Uganda charges $700 USD per person; Rwanda charges $1,500 USD. This $800 difference makes Uganda the more budget-friendly option, especially for couples or families where the saving multiplies.\n\nAccommodation costs are comparable at the luxury end, but Uganda offers a wider range of budget and mid-range options than Rwanda. A gorilla trekking trip in Uganda can be done from around $1,200-1,500 per person (including permit, budget lodge and transport), while a comparable trip in Rwanda starts at around $2,000-2,500.'
+        content: 'The most significant difference is permit price. Uganda charges $800 USD per person; Rwanda charges $1,500 USD. This $800 difference makes Uganda the more budget-friendly option, especially for couples or families where the saving multiplies.\n\nAccommodation costs are comparable at the luxury end, but Uganda offers a wider range of budget and mid-range options than Rwanda. A gorilla trekking trip in Uganda can be done from around $1,300-1,600 per person (including permit, budget lodge and transport), while a comparable trip in Rwanda starts at around $2,100-2,600.'
       },
       {
         id: 'accessibility',
@@ -261,11 +261,11 @@ export const guides: Guide[] = [
       }
     ],
     faq: [
-      { question: 'Is it cheaper to see gorillas in Uganda or Rwanda?', answer: 'Uganda is significantly cheaper. Permits cost $700 in Uganda versus $1,500 in Rwanda. Budget accommodation is also more affordable in Uganda.' },
+      { question: 'Is it cheaper to see gorillas in Uganda or Rwanda?', answer: 'Uganda is significantly cheaper. Permits cost $800 in Uganda versus $1,500 in Rwanda. Budget accommodation is also more affordable in Uganda.' },
       { question: 'Is gorilla trekking harder in Uganda or Rwanda?', answer: 'Uganda\'s Bwindi forest is generally more challenging — denser vegetation, steeper terrain, and longer average trek times. Rwanda\'s Volcanoes NP has more open bamboo forest and tends to have shorter treks.' },
       { question: 'Can I do gorilla trekking in both Uganda and Rwanda?', answer: 'Yes, some travellers visit both countries. You can cross from Uganda to Rwanda (or vice versa) in 4-5 hours via the Cyanika or Katuna border crossings.' }
     ],
-    summary: 'Uganda offers more affordable permits ($700 vs $1,500), a wilder trekking experience, and more gorilla families. Rwanda is easier to reach and has gentler terrain. Both offer extraordinary gorilla encounters — your choice depends on budget, time, and the style of experience you prefer.',
+    summary: 'Uganda offers more affordable permits ($800 vs $1,500), a wilder trekking experience, and more gorilla families. Rwanda is easier to reach and has gentler terrain. Both offer extraordinary gorilla encounters — your choice depends on budget, time, and the style of experience you prefer.',
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'sanctuary-gorilla-forest-camp', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda', 'how-to-get-to-bwindi-from-kigali'],
     image: '/images/placeholder.svg',
@@ -279,13 +279,13 @@ export const guides: Guide[] = [
     seoTitle: 'Gorilla Trekking Cost Uganda — Full Budget Breakdown 2025',
     metaDescription: 'Complete cost breakdown for gorilla trekking in Uganda — permits, accommodation, transport, tips, and how to plan a budget, mid-range or luxury trip.',
     category: 'gorilla-trekking',
-    quickAnswer: 'A gorilla trekking trip in Uganda costs roughly $1,200-1,500 per person on a budget, $2,000-3,000 mid-range, or $4,000-6,000 for luxury. The largest single cost is the $700 gorilla permit. Other expenses include accommodation ($40-1,500/night), transport ($150-600), porter hire ($15-20), and tips.',
+    quickAnswer: 'A gorilla trekking trip in Uganda costs roughly $1,300-1,600 per person on a budget, $2,000-3,000 mid-range, or $4,000-6,000 for luxury. The largest single cost is the $800 gorilla permit. Other expenses include accommodation ($40-1,500/night), transport ($150-600), porter hire ($15-20), and tips.',
     shortDescription: 'Full budget breakdown for gorilla trekking — permits, lodges, transport, tips, and how to save money.',
     sections: [
       {
         id: 'permit-cost',
-        title: 'Gorilla Trekking Permit: $700',
-        content: 'The gorilla trekking permit costs $700 USD per person and is the single largest expense. This fee is set by the Uganda Wildlife Authority and cannot be negotiated. The permit includes park entry, guide services, and the one-hour gorilla viewing time.\n\nFor the gorilla habituation experience (four hours instead of one), the permit costs $1,500 USD per person. This is available only in the Rushaga sector.\n\nPermits must be paid in advance at the time of booking. They are non-refundable in most cases, though some operators offer rescheduling options with sufficient notice.'
+        title: 'Gorilla Trekking Permit: $800',
+        content: 'The gorilla trekking permit costs $800 USD per person and is the single largest expense. This fee is set by the Uganda Wildlife Authority and cannot be negotiated. The permit includes park entry, guide services, and the one-hour gorilla viewing time.\n\nFor the gorilla habituation experience (four hours instead of one), the permit costs $1,500 USD per person. This is available only in the Rushaga sector.\n\nPermits must be paid in advance at the time of booking. They are non-refundable in most cases, though some operators offer rescheduling options with sufficient notice.'
       },
       {
         id: 'accommodation-costs',
@@ -305,15 +305,15 @@ export const guides: Guide[] = [
       {
         id: 'budget-breakdown',
         title: 'Sample Budgets',
-        content: 'Budget trip (per person, 3 nights): Permit $700, accommodation $180 (3 nights at $60), transport $300 (shared road transfer return), porter and tips $40, extras $80. Total: approximately $1,300.\n\nMid-range trip (per person, 3 nights): Permit $700, accommodation $750 (3 nights at $250), transport $500 (domestic flights), porter and tips $50, extras $150. Total: approximately $2,150.\n\nLuxury trip (per person, 3 nights): Permit $700, accommodation $2,100 (3 nights at $700), transport $600 (charter flight), porter and tips $50, extras $300. Total: approximately $3,750.'
+        content: 'Budget trip (per person, 3 nights): Permit $800, accommodation $180 (3 nights at $60), transport $300 (shared road transfer return), porter and tips $40, extras $80. Total: approximately $1,400.\n\nMid-range trip (per person, 3 nights): Permit $800, accommodation $750 (3 nights at $250), transport $500 (domestic flights), porter and tips $50, extras $150. Total: approximately $2,250.\n\nLuxury trip (per person, 3 nights): Permit $800, accommodation $2,100 (3 nights at $800), transport $600 (charter flight), porter and tips $50, extras $300. Total: approximately $3,850.'
       }
     ],
     faq: [
-      { question: 'How much is a gorilla permit in Uganda?', answer: 'A standard gorilla trekking permit costs $700 USD per person. The gorilla habituation experience permit costs $1,500 USD per person.' },
-      { question: 'Can I do gorilla trekking cheaply?', answer: 'Yes. With a budget lodge ($40-80/night), shared transport and careful planning, a gorilla trekking trip can cost around $1,200-1,500 per person including the $700 permit.' },
+      { question: 'How much is a gorilla permit in Uganda?', answer: 'A standard gorilla trekking permit costs $800 USD per person. The gorilla habituation experience permit costs $1,500 USD per person.' },
+      { question: 'Can I do gorilla trekking cheaply?', answer: 'Yes. With a budget lodge ($40-80/night), shared transport and careful planning, a gorilla trekking trip can cost around $1,300-1,600 per person including the $800 permit.' },
       { question: 'Are tips expected after gorilla trekking?', answer: 'Tips are discretionary but customary. $10-20 per person for the lead guide and $5-10 per person for trackers is standard. Porter hire is separate at $15-20.' }
     ],
-    summary: 'The $700 permit is the biggest cost. Total trip costs range from $1,200 (budget) to $4,000+ (luxury) per person for a three-night stay. Flying to Bwindi saves time, hiring a porter is excellent value, and visiting in the wet season can reduce accommodation costs.',
+    summary: 'The $800 permit is the biggest cost. Total trip costs range from $1,400 (budget) to $4,000+ (luxury) per person for a three-night stay. Flying to Bwindi saves time, hiring a porter is excellent value, and visiting in the wet season can reduce accommodation costs.',
     relatedLodgeSlugs: ['gorilla-bluff-lodge', 'ichumbi-gorilla-lodge', 'ride-4-a-woman-guesthouse', 'buhoma-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'uganda-vs-rwanda-gorilla-trekking', 'best-budget-lodges-bwindi', 'is-gorilla-trekking-worth-it'],
     image: '/images/placeholder.svg',
@@ -327,13 +327,13 @@ export const guides: Guide[] = [
     seoTitle: 'Gorilla Habituation vs Trekking — Which to Choose? 2025',
     metaDescription: 'Compare gorilla habituation and standard trekking in Bwindi — duration, cost, experience, availability, and which is right for you.',
     category: 'gorilla-trekking',
-    quickAnswer: 'Standard gorilla trekking costs $700 and gives you one hour with a fully habituated family. The gorilla habituation experience costs $1,500 and gives you four hours with a semi-habituated family — a more intimate, raw encounter. Habituation is only available in Rushaga sector and is limited to four people per day.',
+    quickAnswer: 'Standard gorilla trekking costs $800 and gives you one hour with a fully habituated family. The gorilla habituation experience costs $1,500 and gives you four hours with a semi-habituated family — a more intimate, raw encounter. Habituation is only available in Rushaga sector and is limited to four people per day.',
     shortDescription: 'Compare the standard one-hour trek with the extended four-hour habituation experience — costs, differences, and which to choose.',
     sections: [
       {
         id: 'standard-trekking',
         title: 'Standard Gorilla Trekking',
-        content: 'Standard gorilla trekking is the classic Bwindi experience. You trek into the forest with a guide and rangers, find a fully habituated gorilla family, and spend one hour observing them at close range. Groups are limited to eight visitors per family per day.\n\nThe gorillas in fully habituated families are completely relaxed around humans. They continue feeding, playing and interacting naturally, often approaching within a few metres. This makes for excellent photography and a deeply moving encounter.\n\nPermits cost $700 USD and are available across all four sectors — Buhoma, Rushaga, Nkuringo and Ruhija. This is the option most visitors choose and the one best suited to first-time gorilla trekkers.'
+        content: 'Standard gorilla trekking is the classic Bwindi experience. You trek into the forest with a guide and rangers, find a fully habituated gorilla family, and spend one hour observing them at close range. Groups are limited to eight visitors per family per day.\n\nThe gorillas in fully habituated families are completely relaxed around humans. They continue feeding, playing and interacting naturally, often approaching within a few metres. This makes for excellent photography and a deeply moving encounter.\n\nPermits cost $800 USD and are available across all four sectors — Buhoma, Rushaga, Nkuringo and Ruhija. This is the option most visitors choose and the one best suited to first-time gorilla trekkers.'
       },
       {
         id: 'habituation-experience',
@@ -343,7 +343,7 @@ export const guides: Guide[] = [
       {
         id: 'key-differences',
         title: 'Key Differences',
-        content: 'Duration: One hour (trekking) versus four hours (habituation). Cost: $700 versus $1,500. Group size: Up to eight visitors (trekking) versus up to four (habituation). Availability: All four sectors (trekking) versus Rushaga only (habituation).\n\nThe gorilla families in the habituation programme may be less predictable — they might move away, display more cautiously, or be harder to approach. This rawness is part of the appeal for experienced wildlife enthusiasts who want a less curated encounter.\n\nPhotography during habituation can be more challenging due to the gorillas\' wariness, but the extended time compensates. You may also witness behaviours — such as initial reactions to human presence — that you would not see with fully habituated families.'
+        content: 'Duration: One hour (trekking) versus four hours (habituation). Cost: $800 versus $1,500. Group size: Up to eight visitors (trekking) versus up to four (habituation). Availability: All four sectors (trekking) versus Rushaga only (habituation).\n\nThe gorilla families in the habituation programme may be less predictable — they might move away, display more cautiously, or be harder to approach. This rawness is part of the appeal for experienced wildlife enthusiasts who want a less curated encounter.\n\nPhotography during habituation can be more challenging due to the gorillas\' wariness, but the extended time compensates. You may also witness behaviours — such as initial reactions to human presence — that you would not see with fully habituated families.'
       },
       {
         id: 'which-to-choose',
@@ -356,7 +356,7 @@ export const guides: Guide[] = [
       { question: 'Where is the gorilla habituation experience available?', answer: 'The habituation experience is only available in the Rushaga sector of Bwindi Impenetrable National Park.' },
       { question: 'Can I do both trekking and habituation?', answer: 'Yes, many visitors do a standard trek on one day and the habituation experience on another. You need separate permits for each.' }
     ],
-    summary: 'Standard trekking ($700, one hour, eight visitors) is ideal for first-timers and offers guaranteed close encounters. The habituation experience ($1,500, four hours, four visitors) is for those seeking a deeper, more exclusive encounter with a semi-habituated family. Both are extraordinary — your choice depends on budget, experience level, and what kind of encounter you seek.',
+    summary: 'Standard trekking ($800, one hour, eight visitors) is ideal for first-timers and offers guaranteed close encounters. The habituation experience ($1,500, four hours, four visitors) is for those seeking a deeper, more exclusive encounter with a semi-habituated family. Both are extraordinary — your choice depends on budget, experience level, and what kind of encounter you seek.',
     relatedLodgeSlugs: ['gorilla-safari-lodge', 'gorilla-valley-lodge', 'rushaga-gorilla-camp', 'ichumbi-gorilla-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda', 'rushaga-vs-buhoma-vs-ruhija-vs-nkuringo'],
     image: '/images/placeholder.svg',
@@ -610,7 +610,7 @@ export const guides: Guide[] = [
     sections: [
       { id: 'route-options', title: 'Route Options', content: 'Two border crossings connect Rwanda to southwestern Uganda near Bwindi: Cyanika (closer to Kisoro and the southern sectors) and Katuna (closer to Kabale and the northern sectors).\n\nThe Cyanika crossing is the most direct route to Rushaga and Nkuringo, taking approximately 4-5 hours from Kigali. The road on the Rwandan side is excellent tarmac throughout. After crossing the border, the road to Bwindi is unpaved and requires a 4x4.\n\nThe Katuna crossing is better for reaching Buhoma, taking approximately 6-7 hours from Kigali via Kabale. Roads are generally good on both sides of the border, though the final section to Bwindi is unpaved.' },
       { id: 'border-crossing', title: 'Border Crossing Practicalities', content: 'The Cyanika and Katuna borders are open from 6:00 AM to 10:00 PM. The crossing process typically takes 30-60 minutes depending on queues. You will need your passport, Uganda visa (or evidence of e-visa approval), and yellow fever vaccination certificate.\n\nUganda visas cost $50 USD and can be obtained at the border or in advance as an e-visa through the Uganda immigration website. The East Africa Tourist Visa ($100) covers Uganda, Rwanda and Kenya and is excellent value if you are visiting multiple countries.\n\nMost tour operators and lodges arrange cross-border transfers, handling the logistics and ensuring a smooth crossing. Private transfers from Kigali to Bwindi cost $100-200 per person.' },
-      { id: 'combining-uganda-rwanda', title: 'Combining Uganda and Rwanda', content: 'Many travellers combine gorilla trekking in both countries — tracking in Bwindi ($700 permit) and in Rwanda\'s Volcanoes National Park ($1,500 permit) for the ultimate gorilla experience. The proximity of the two parks makes this feasible within a single trip.\n\nA typical combined itinerary might include two nights near Volcanoes NP in Rwanda, a cross-border transfer day (with possible stops at Lake Bunyonyi), and two nights near Bwindi in Uganda. This gives you gorilla treks in both countries with minimal additional travel.' }
+      { id: 'combining-uganda-rwanda', title: 'Combining Uganda and Rwanda', content: 'Many travellers combine gorilla trekking in both countries — tracking in Bwindi ($800 permit) and in Rwanda\'s Volcanoes National Park ($1,500 permit) for the ultimate gorilla experience. The proximity of the two parks makes this feasible within a single trip.\n\nA typical combined itinerary might include two nights near Volcanoes NP in Rwanda, a cross-border transfer day (with possible stops at Lake Bunyonyi), and two nights near Bwindi in Uganda. This gives you gorilla treks in both countries with minimal additional travel.' }
     ],
     faq: [
       { question: 'How long does it take to drive from Kigali to Bwindi?', answer: 'The drive takes 4-6 hours depending on which border crossing you use and which sector of Bwindi you are heading to. Rushaga is closest (4-5 hours via Cyanika).' },
@@ -663,7 +663,7 @@ export const guides: Guide[] = [
     sections: [
       { id: 'ancient-forest', title: 'An Ancient Forest', content: 'Bwindi Impenetrable Forest is one of the oldest rainforests in Africa, estimated to be over 25,000 years old. It survived the last Ice Age when most of Africa\'s forests retreated, making it a refugium for species that disappeared elsewhere. This deep history explains its extraordinary biodiversity — over 1,000 flowering plant species, 350 bird species, 120 mammal species, and roughly half the world\'s mountain gorillas.\n\nThe forest covers 331 square kilometres of steep, mountainous terrain in southwestern Uganda at altitudes from 1,160 to 2,607 metres. Its name — Impenetrable — reflects the dense undergrowth of ferns, vines and shrubs that make travel through the forest extremely difficult.' },
       { id: 'conservation-history', title: 'Conservation Timeline', content: 'In 1932, the colonial government gazetted Bwindi as a forest reserve, primarily to protect its watershed and timber resources. In 1961, two small areas within the forest were designated as animal sanctuaries. For decades, the forest was managed primarily as a timber resource with limited wildlife protection.\n\nIn 1991, following growing international awareness of the mountain gorilla\'s plight, the Ugandan government upgraded Bwindi to a national park — ending logging and other extractive activities. In 1994, UNESCO recognised Bwindi as a World Heritage Site for its outstanding universal value, particularly its mountain gorilla population and exceptional biodiversity.' },
-      { id: 'gorilla-tourism', title: 'The Rise of Gorilla Tourism', content: 'Gorilla habituation for tourism purposes began in the early 1990s. The process — gradually accustoming a wild gorilla family to human presence over 2-3 years — was pioneered in Rwanda\'s Volcanoes National Park and adapted for Bwindi. The first trekking permits were issued in the Buhoma sector.\n\nGorilla tourism transformed the local economy and conservation landscape. Permit revenue (currently $700 per person) funds park management, anti-poaching patrols, and community development projects. A portion of revenue is shared directly with communities surrounding the park, creating economic incentives to protect rather than exploit the forest.\n\nToday, Bwindi has approximately 20 habituated gorilla families across four sectors and issues around 160 permits per day, generating millions of dollars annually for conservation and community development.' }
+      { id: 'gorilla-tourism', title: 'The Rise of Gorilla Tourism', content: 'Gorilla habituation for tourism purposes began in the early 1990s. The process — gradually accustoming a wild gorilla family to human presence over 2-3 years — was pioneered in Rwanda\'s Volcanoes National Park and adapted for Bwindi. The first trekking permits were issued in the Buhoma sector.\n\nGorilla tourism transformed the local economy and conservation landscape. Permit revenue (currently $800 per person) funds park management, anti-poaching patrols, and community development projects. A portion of revenue is shared directly with communities surrounding the park, creating economic incentives to protect rather than exploit the forest.\n\nToday, Bwindi has approximately 20 habituated gorilla families across four sectors and issues around 160 permits per day, generating millions of dollars annually for conservation and community development.' }
     ],
     faq: [
       { question: 'When was Bwindi made a national park?', answer: 'Bwindi was upgraded from a forest reserve to a national park in 1991 and designated a UNESCO World Heritage Site in 1994.' },
@@ -754,7 +754,7 @@ export const guides: Guide[] = [
     faq: [
       { question: 'What is the cheapest lodge near Bwindi?', answer: 'Ride 4 A Woman Guesthouse in Buhoma starts from $30 per night. Ichumbi Gorilla Lodge and Gorilla Bluff Lodge start from $40. All offer clean rooms and meals.' },
       { question: 'Are budget lodges clean and safe?', answer: 'Yes, all the lodges listed here maintain clean rooms with hot water, mosquito nets, and secure premises. Standards are basic but comfortable.' },
-      { question: 'Can I do gorilla trekking on a budget?', answer: 'Yes. With a budget lodge ($30-80/night), shared road transport, and careful planning, a gorilla trekking trip can cost around $1,200-1,500 per person including the $700 permit.' }
+      { question: 'Can I do gorilla trekking on a budget?', answer: 'Yes. With a budget lodge ($30-80/night), shared road transport, and careful planning, a gorilla trekking trip can cost around $1,300-1,600 per person including the $800 permit.' }
     ],
     summary: 'Budget lodges near Bwindi offer clean rooms, hot water, home-cooked meals, and warm hospitality from as little as $30 per night. Combined with shared transport and smart planning, gorilla trekking is achievable on a modest budget.',
     relatedLodgeSlugs: ['ichumbi-gorilla-lodge', 'ride-4-a-woman-guesthouse', 'gorilla-bluff-lodge'],
@@ -823,20 +823,20 @@ export const guides: Guide[] = [
     slug: 'is-gorilla-trekking-worth-it',
     title: 'Is Gorilla Trekking Worth the Money?',
     seoTitle: 'Is Gorilla Trekking Worth It? Honest Cost vs Experience Analysis 2025',
-    metaDescription: 'Is gorilla trekking worth the $700 permit and trip cost? An honest analysis of value, what makes the experience unique, and who should (and shouldn\'t) go.',
+    metaDescription: 'Is gorilla trekking worth the $800 permit and trip cost? An honest analysis of value, what makes the experience unique, and who should (and shouldn\'t) go.',
     category: 'faq',
-    quickAnswer: 'Yes. Gorilla trekking is widely regarded as one of the most profound wildlife experiences on earth. The $700 permit funds critical conservation of an endangered species, and the one-hour encounter with a gorilla family in their natural forest habitat is an experience that stays with you for life. Most visitors describe it as worth every penny.',
-    shortDescription: 'An honest analysis of whether the $700 permit and trip costs are justified — spoiler: most visitors say yes.',
+    quickAnswer: 'Yes. Gorilla trekking is widely regarded as one of the most profound wildlife experiences on earth. The $800 permit funds critical conservation of an endangered species, and the one-hour encounter with a gorilla family in their natural forest habitat is an experience that stays with you for life. Most visitors describe it as worth every penny.',
+    shortDescription: 'An honest analysis of whether the $800 permit and trip costs are justified — spoiler: most visitors say yes.',
     sections: [
       { id: 'the-experience', title: 'What Makes It Special', content: 'There are fewer than 1,100 mountain gorillas left on earth. Sitting just metres from a 200 kg silverback in an ancient rainforest, watching a mother nurse her infant while juveniles play overhead — this is an encounter that no zoo, documentary or photograph can replicate.\n\nThe intimacy of the experience is what sets it apart. Habituated gorillas are completely relaxed in your presence. They may feed within arm\'s reach, make eye contact, or simply sit peacefully while you watch. The emotional impact of recognising how similar gorillas are to us — their expressions, family bonds, and individual personalities — is profound.' },
-      { id: 'where-the-money-goes', title: 'Where Your $700 Goes', content: 'Your permit fee is not just a ticket — it is a direct contribution to conservation. The revenue funds anti-poaching patrols, park management, gorilla veterinary care, and community development projects around Bwindi. Without tourism revenue, the mountain gorilla\'s survival would be far less certain.\n\nA portion of permit revenue is shared directly with communities surrounding the park, creating economic incentives to protect rather than exploit the forest. Your visit has a tangible positive impact on both gorillas and people.' },
-      { id: 'honest-assessment', title: 'Who Might Not Find It Worth It', content: 'If you have serious mobility issues that would make a forest trek miserable rather than adventurous, the physical challenge may outweigh the reward. If you are strictly budget-limited and $700 plus travel costs would cause financial stress, there is no shame in choosing other wildlife experiences first.\n\nIf you are the kind of traveller who values a perfectly curated, air-conditioned experience, the muddy, sweaty, unpredictable nature of gorilla trekking may not suit your style. The forest is real wilderness — you will get dirty, tired, and possibly rained on. That rawness is part of the magic for most people, but not for everyone.' }
+      { id: 'where-the-money-goes', title: 'Where Your $800 Goes', content: 'Your permit fee is not just a ticket — it is a direct contribution to conservation. The revenue funds anti-poaching patrols, park management, gorilla veterinary care, and community development projects around Bwindi. Without tourism revenue, the mountain gorilla\'s survival would be far less certain.\n\nA portion of permit revenue is shared directly with communities surrounding the park, creating economic incentives to protect rather than exploit the forest. Your visit has a tangible positive impact on both gorillas and people.' },
+      { id: 'honest-assessment', title: 'Who Might Not Find It Worth It', content: 'If you have serious mobility issues that would make a forest trek miserable rather than adventurous, the physical challenge may outweigh the reward. If you are strictly budget-limited and $800 plus travel costs would cause financial stress, there is no shame in choosing other wildlife experiences first.\n\nIf you are the kind of traveller who values a perfectly curated, air-conditioned experience, the muddy, sweaty, unpredictable nature of gorilla trekking may not suit your style. The forest is real wilderness — you will get dirty, tired, and possibly rained on. That rawness is part of the magic for most people, but not for everyone.' }
     ],
     faq: [
       { question: 'Is gorilla trekking a once-in-a-lifetime experience?', answer: 'Many people describe it that way. The combination of the endangered species, the ancient forest setting, the physical effort of the trek, and the emotional impact of the encounter creates a genuinely unique experience.' },
       { question: 'Are there cheaper alternatives to gorilla trekking?', answer: 'Chimpanzee tracking in Uganda costs $50-200 and is an excellent primate experience. However, gorillas offer a fundamentally different encounter — their size, calm demeanour, and almost-human quality create an experience that chimpanzee tracking cannot replicate.' }
     ],
-    summary: 'Gorilla trekking is worth it for the vast majority of visitors. The $700 permit funds conservation of an endangered species, and the one-hour encounter with a gorilla family in their natural habitat is an experience that stays with you for life.',
+    summary: 'Gorilla trekking is worth it for the vast majority of visitors. The $800 permit funds conservation of an endangered species, and the one-hour encounter with a gorilla family in their natural habitat is an experience that stays with you for life.',
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'mahogany-springs-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['gorilla-trekking-cost-uganda', 'complete-guide-gorilla-trekking-bwindi', 'what-happens-gorilla-trekking-day'],
     image: '/images/placeholder.svg',

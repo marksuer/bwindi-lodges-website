@@ -94,7 +94,7 @@ export default function UgandaSafariPage() {
           <li><strong>Tree-climbing lions:</strong> The Ishasha sector of Queen Elizabeth National Park is one of only two places in Africa where lions regularly climb trees.</li>
           <li><strong>Birdwatching paradise:</strong> Over 1,000 bird species — more than any other African country of its size. Bwindi alone has over 350 species.</li>
           <li><strong>Fewer crowds:</strong> Uganda sees a fraction of the tourist numbers of Kenya and Tanzania, making for a more exclusive, intimate experience.</li>
-          <li><strong>Value for money:</strong> Safari costs in Uganda are generally lower than in East African neighbours, and gorilla permits ($700) are less than half the price of Rwanda&apos;s ($1,500).</li>
+          <li><strong>Value for money:</strong> Safari costs in Uganda are generally lower than in East African neighbours, and gorilla permits ($800) are less than half the price of Rwanda&apos;s ($1,500).</li>
           <li><strong>Diverse landscapes:</strong> Equatorial forests, volcanic mountains, vast lakes, and savannah plains — all within a day&apos;s drive of each other.</li>
         </ul>
 
@@ -226,7 +226,7 @@ export default function UgandaSafariPage() {
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Over 1,000 bird species</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Mountain gorillas and chimpanzees</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Tree-climbing lions in Ishasha</li>
-            <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Gorilla permit: $700 (vs $1,500 in Rwanda)</li>
+            <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Gorilla permit: $800 (vs $1,500 in Rwanda)</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Best combined with 7 – 14 day itinerary</li>
           </ul>
         </div>

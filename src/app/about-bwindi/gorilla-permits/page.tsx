@@ -5,7 +5,7 @@ import InfoPageLayout from '@/components/InfoPageLayout';
 export const metadata: Metadata = {
   title: 'Bwindi Gorilla Permits — Prices, Booking, and Availability Guide',
   description:
-    'Complete guide to Uganda gorilla trekking permits. Current prices ($700 foreign non-resident), how to book through UWA or tour operators, availability tips, and cancellation policies.',
+    'Complete guide to Uganda gorilla trekking permits. Current prices ($800 foreign non-resident), how to book through UWA or tour operators, availability tips, and cancellation policies.',
   keywords: [
     'gorilla permit Uganda',
     'Bwindi gorilla permit price',
@@ -34,7 +34,7 @@ const jsonLd = {
           name: 'How much is a gorilla trekking permit in Uganda?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A gorilla trekking permit in Uganda costs $700 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. These prices are set by the Uganda Wildlife Authority (UWA).',
+            text: 'A gorilla trekking permit in Uganda costs $800 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. These prices are set by the Uganda Wildlife Authority (UWA).',
           },
         },
         {
@@ -91,7 +91,7 @@ export default function GorillaPermitsPage() {
                 <p className="font-medium text-forest">Foreign Non-Resident</p>
                 <p className="text-xs text-dark/60">International visitors</p>
               </div>
-              <p className="font-serif text-2xl font-bold text-forest">$700</p>
+              <p className="font-serif text-2xl font-bold text-forest">$800</p>
             </div>
             <div className="flex items-center justify-between border-b border-sand/30 pb-3">
               <div>
@@ -187,7 +187,7 @@ export default function GorillaPermitsPage() {
             <div>
               <h4 className="font-medium text-forest">Uganda (Bwindi)</h4>
               <ul className="mt-2 space-y-1 text-dark/80">
-                <li>Permit: $700</li>
+                <li>Permit: $800</li>
                 <li>Over 20 habituated families</li>
                 <li>4 sectors to choose from</li>
                 <li>More diverse terrain and experience</li>
@@ -212,7 +212,7 @@ export default function GorillaPermitsPage() {
               How much is a gorilla trekking permit in Uganda?
             </summary>
             <p className="mt-3 text-dark/80">
-              A gorilla permit costs $700 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. These prices are set by UWA and are subject to change.
+              A gorilla permit costs $800 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. These prices are set by UWA and are subject to change.
             </p>
           </details>
           <details className="group rounded-lg border border-sand/50 bg-cream/40 px-5 py-4">

@@ -76,7 +76,7 @@ export default function BudgetLodgesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <InfoPageLayout title="Budget Lodges in Bwindi" breadcrumb="Budget Lodges">
         <p className="text-lg leading-relaxed">
-          Gorilla trekking in Bwindi does not have to break the bank. While the permit itself is a significant investment at $700, your accommodation costs can be kept remarkably low without sacrificing comfort, safety, or proximity to the park. Budget lodges and eco-camps near Bwindi offer clean rooms, filling meals, and warm hospitality — often run by local communities who benefit directly from your stay.
+          Gorilla trekking in Bwindi does not have to break the bank. While the permit itself is a significant investment at $800, your accommodation costs can be kept remarkably low without sacrificing comfort, safety, or proximity to the park. Budget lodges and eco-camps near Bwindi offer clean rooms, filling meals, and warm hospitality — often run by local communities who benefit directly from your stay.
         </p>
 
         <h2>What to Expect at Budget Lodges</h2>

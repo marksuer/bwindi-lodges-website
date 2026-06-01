@@ -20,7 +20,7 @@ const faqData = [
   {
     question: 'How much does a gorilla trekking permit cost in Uganda?',
     answer:
-      'A gorilla trekking permit in Uganda costs $700 USD for foreign non-residents and $600 USD for foreign residents. Ugandan nationals pay UGX 250,000. Permits are issued by the Uganda Wildlife Authority (UWA) and should be booked well in advance, especially for the peak dry seasons.',
+      'A gorilla trekking permit in Uganda costs $800 USD for foreign non-residents and $600 USD for foreign residents. Ugandan nationals pay UGX 250,000. Permits are issued by the Uganda Wildlife Authority (UWA) and should be booked well in advance, especially for the peak dry seasons.',
   },
   {
     question: 'What is the best time to visit Bwindi Impenetrable National Park?',
@@ -244,7 +244,7 @@ export default function TravelInfoPage() {
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               <div className="rounded-xl bg-white p-6 shadow-sm text-center">
                 <p className="text-sm font-medium text-dark/50 uppercase tracking-wide">Foreign Non-Resident</p>
-                <p className="mt-2 font-serif text-3xl font-bold text-forest">$700</p>
+                <p className="mt-2 font-serif text-3xl font-bold text-forest">$800</p>
                 <p className="mt-1 text-sm text-dark/60">USD per person</p>
               </div>
               <div className="rounded-xl bg-white p-6 shadow-sm text-center">

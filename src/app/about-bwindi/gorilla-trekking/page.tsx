@@ -43,7 +43,7 @@ const jsonLd = {
           name: 'How much does a gorilla trekking permit cost in Uganda?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A gorilla trekking permit in Uganda costs $700 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens.',
+            text: 'A gorilla trekking permit in Uganda costs $800 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens.',
           },
         },
         {
@@ -125,14 +125,14 @@ export default function GorillaTrekkingPage() {
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Minimum age: 15 years</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Altitude: 1,160 – 2,607 m</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Available 365 days a year</li>
-            <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Permit cost: $700 (foreign non-resident)</li>
+            <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Permit cost: $800 (foreign non-resident)</li>
             <li className="flex items-start gap-2"><span className="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-safari" />Over 20 habituated gorilla families</li>
           </ul>
         </div>
 
         <h2>Gorilla Trekking Permit Costs and Booking</h2>
         <p>
-          Every visitor needs a gorilla trekking permit issued by the Uganda Wildlife Authority. The current prices are $700 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. Permits should be booked well in advance — ideally three to six months ahead for peak season (June to September and December to February). You can book directly through UWA or through a licensed tour operator. Read our dedicated <Link href="/about-bwindi/gorilla-permits">gorilla permits guide</Link> for full details.
+          Every visitor needs a gorilla trekking permit issued by the Uganda Wildlife Authority. The current prices are $800 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. Permits should be booked well in advance — ideally three to six months ahead for peak season (June to September and December to February). You can book directly through UWA or through a licensed tour operator. Read our dedicated <Link href="/about-bwindi/gorilla-permits">gorilla permits guide</Link> for full details.
         </p>
 
         <h2>Physical Requirements and Fitness Level</h2>
@@ -205,7 +205,7 @@ export default function GorillaTrekkingPage() {
               How much does a gorilla trekking permit cost in Uganda?
             </summary>
             <p className="mt-3 text-dark/80">
-              A gorilla trekking permit costs $700 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. Permits are issued by the Uganda Wildlife Authority and can be booked directly or through a licensed tour operator.
+              A gorilla trekking permit costs $800 for foreign non-residents, $600 for foreign residents, and UGX 300,000 for East African citizens. Permits are issued by the Uganda Wildlife Authority and can be booked directly or through a licensed tour operator.
             </p>
           </details>
           <details className="group rounded-lg border border-sand/50 bg-cream/40 px-5 py-4">
