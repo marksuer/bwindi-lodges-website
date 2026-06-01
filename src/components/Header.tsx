@@ -7,6 +7,7 @@ import Link from 'next/link';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/lodges', label: 'Lodges' },
+  { href: '/guides', label: 'Guides' },
   { href: '/experiences', label: 'Experiences' },
   { href: '/about-bwindi', label: 'About Bwindi' },
   { href: '/travel-info', label: 'Travel Info' },

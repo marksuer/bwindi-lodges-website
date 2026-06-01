@@ -3,6 +3,7 @@ import FeaturedLodges from '@/components/FeaturedLodges';
 import WhyChoose from '@/components/WhyChoose';
 import AboutBwindiSection from '@/components/AboutBwindiSection';
 import ExperiencesSection from '@/components/ExperiencesSection';
+import GuidesSection from '@/components/GuidesSection';
 import CTASection from '@/components/CTASection';
 import { siteConfig } from '@/data/site-config';
 
@@ -60,6 +61,7 @@ export default function Home() {
       <WhyChoose />
       <AboutBwindiSection />
       <ExperiencesSection />
+      <GuidesSection />
       <CTASection />
     </>
   );

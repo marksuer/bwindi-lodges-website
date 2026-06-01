@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { lodges } from '@/data/lodges';
+import { guides } from '@/data/guides';
 import { siteConfig } from '@/data/site-config';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     '',
     '/lodges',
+    '/guides',
     '/experiences',
     '/about-bwindi',
     '/about-bwindi/gorilla-trekking',
@@ -39,13 +41,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const guidePages = guides.map((guide) => ({
+    url: `${baseUrl}/guides/${guide.slug}`,
+    lastModified: new Date(guide.updatedDate),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+
   return [
     ...staticPages.map((path) => ({
       url: `${baseUrl}${path}`,
       lastModified: new Date(),
       changeFrequency: (path === '' ? 'weekly' : 'monthly') as 'weekly' | 'monthly',
-      priority: path === '' ? 1 : path === '/lodges' ? 0.9 : 0.7,
+      priority: path === '' ? 1 : path === '/lodges' ? 0.9 : path === '/guides' ? 0.85 : 0.7,
     })),
     ...lodgePages,
+    ...guidePages,
   ];
 }
