@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Lodge } from '@/data/lodges';
+import FallbackImage from '@/components/FallbackImage';
 
 const budgetBadgeStyle: Record<Lodge['budget'], string> = {
   Luxury: 'bg-sand/90 text-forest',
@@ -14,6 +15,11 @@ export default function LodgeCard({ lodge }: { lodge: Lodge }) {
       className="group flex flex-col rounded-xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
     >
       <div className="relative h-56 overflow-hidden rounded-t-xl bg-olive">
+        <FallbackImage
+          src={lodge.image}
+          alt={lodge.name}
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-forest/70 via-forest/20 to-transparent" />
         <span className="absolute left-3 top-3 rounded-full bg-forest/80 px-3 py-1 text-sm font-medium text-cream backdrop-blur-sm">
           {lodge.sector}

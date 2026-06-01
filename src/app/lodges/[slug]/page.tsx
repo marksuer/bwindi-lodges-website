@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { lodges, getLodgeBySlug, getRelatedLodges } from '@/data/lodges';
 import { siteConfig } from '@/data/site-config';
+import FallbackImage from '@/components/FallbackImage';
 
 export function generateStaticParams() {
   return lodges.map((lodge) => ({ slug: lodge.slug }));
@@ -154,17 +155,25 @@ export default async function LodgeDetailPage({
           </div>
           <h1 className="font-serif text-4xl font-bold tracking-tight text-forest md:text-5xl">{lodge.name}</h1>
           <p className="mt-3 text-lg text-dark/70">{lodge.priceRange}</p>
-          <div className="mt-8 flex h-72 items-center justify-center rounded-xl bg-olive sm:h-96">
-            <span className="text-sm font-medium tracking-wider text-cream/60 uppercase">Lodge Photo</span>
+          <div className="mt-8 overflow-hidden rounded-xl">
+            <FallbackImage
+              src={lodge.image}
+              alt={lodge.name}
+              className="h-72 w-full object-cover sm:h-96"
+            />
           </div>
         </header>
 
         {/* Gallery */}
         <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
-            {[0, 1, 2, 3].map((i) => (
-              <div key={i} className={`flex h-40 items-center justify-center rounded-lg sm:h-56 ${i % 2 === 0 ? 'bg-safari' : 'bg-olive'}`}>
-                <span className="text-xs font-medium tracking-wider text-cream/50 uppercase">Gallery {i + 1}</span>
+            {lodge.gallery.slice(0, 4).map((img, i) => (
+              <div key={i} className="overflow-hidden rounded-lg">
+                <FallbackImage
+                  src={img}
+                  alt={`${lodge.name} — Gallery ${i + 1}`}
+                  className="h-40 w-full object-cover sm:h-56"
+                />
               </div>
             ))}
           </div>
@@ -339,8 +348,12 @@ export default async function LodgeDetailPage({
               <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {relatedLodges.map((related) => (
                   <Link key={related.slug} href={`/lodges/${related.slug}`} className="group rounded-xl border border-sand/40 bg-white shadow-sm transition-all hover:shadow-md">
-                    <div className="flex h-44 items-center justify-center rounded-t-xl bg-olive">
-                      <span className="text-xs font-medium tracking-wider text-cream/50 uppercase">Photo</span>
+                    <div className="overflow-hidden rounded-t-xl">
+                      <FallbackImage
+                        src={related.image}
+                        alt={related.name}
+                        className="h-44 w-full object-cover"
+                      />
                     </div>
                     <div className="p-5">
                       <div className="flex flex-wrap items-center gap-2 mb-2">
