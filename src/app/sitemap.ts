@@ -3,6 +3,8 @@ import { lodges } from '@/data/lodges';
 import { guides } from '@/data/guides';
 import { siteConfig } from '@/data/site-config';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
 
