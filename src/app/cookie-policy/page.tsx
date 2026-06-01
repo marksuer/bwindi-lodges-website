@@ -12,7 +12,7 @@ export default function CookiePolicyPage() {
     <>
       {/* Hero Banner */}
       <section className="relative bg-forest py-20">
-        <div className="absolute inset-0 bg-[url('/images/hero-legal.jpg')] bg-cover bg-center opacity-20" />
+        <div className="absolute inset-0 bg-cover bg-center opacity-20" style={{ backgroundImage: "url('/images/hero-legal.jpg')" }} />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav className="mb-6 flex items-center gap-2 text-sm text-cream/60">
             <Link href="/" className="transition-colors hover:text-sand">
