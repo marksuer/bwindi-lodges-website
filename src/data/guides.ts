@@ -86,7 +86,7 @@ export const guides: Guide[] = [
     relatedGuideSlugs: ['what-happens-gorilla-trekking-day', 'how-difficult-is-gorilla-trekking', 'gorilla-trekking-cost-uganda', 'what-to-pack-gorilla-trekking', 'best-time-to-visit-bwindi'],
     image: '/images/placeholder.svg',
     publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -134,8 +134,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['buhoma-lodge', 'mahogany-springs-lodge', 'gorilla-bluff-lodge', 'silverback-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'what-to-pack-gorilla-trekking', 'can-seniors-do-gorilla-trekking', 'what-happens-gorilla-trekking-day'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-01-22',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -183,8 +183,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'silverback-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'how-difficult-is-gorilla-trekking', 'what-happens-gorilla-trekking-day', 'photography-tips-gorilla-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-01-29',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -226,8 +226,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'gorilla-safari-lodge', 'clouds-mountain-gorilla-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda', 'what-to-pack-gorilla-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-02-05',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -269,8 +269,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'sanctuary-gorilla-forest-camp', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda', 'how-to-get-to-bwindi-from-kigali'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-02-12',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -317,8 +317,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['gorilla-bluff-lodge', 'ichumbi-gorilla-lodge', 'ride-4-a-woman-guesthouse', 'buhoma-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'uganda-vs-rwanda-gorilla-trekking', 'best-budget-lodges-bwindi', 'is-gorilla-trekking-worth-it'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-02-19',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -360,8 +360,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['gorilla-safari-lodge', 'gorilla-valley-lodge', 'rushaga-gorilla-camp', 'ichumbi-gorilla-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda', 'rushaga-vs-buhoma-vs-ruhija-vs-nkuringo'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-02-26',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -408,8 +408,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'gorilla-safari-lodge', 'silverback-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'how-difficult-is-gorilla-trekking', 'what-to-pack-gorilla-trekking', 'photography-tips-gorilla-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-05',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -451,8 +451,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'what-happens-gorilla-trekking-day', 'how-close-do-you-get-to-gorillas'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-10',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -494,8 +494,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'silverback-lodge', 'clouds-mountain-gorilla-lodge'],
     relatedGuideSlugs: ['what-to-pack-gorilla-trekking', 'what-happens-gorilla-trekking-day', 'how-close-do-you-get-to-gorillas'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-14',
+    updatedDate: '2026-06-20',
   },
 
   // ═══════════════════════════════════════════════
@@ -541,8 +541,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'sanctuary-gorilla-forest-camp', 'buhoma-lodge', 'silverback-lodge', 'gorilla-bluff-lodge', 'ride-4-a-woman-guesthouse'],
     relatedGuideSlugs: ['rushaga-vs-buhoma-vs-ruhija-vs-nkuringo', 'complete-guide-gorilla-trekking-bwindi', 'things-to-do-buhoma-besides-gorilla-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-18',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -569,8 +569,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'gorilla-safari-lodge', 'clouds-mountain-gorilla-lodge', 'ruhija-gorilla-lodge'],
     relatedGuideSlugs: ['buhoma-complete-visitor-guide', 'complete-guide-gorilla-trekking-bwindi', 'gorilla-habituation-vs-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-22',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -595,8 +595,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['how-to-get-to-bwindi-from-kigali', 'buhoma-complete-visitor-guide', 'gorilla-trekking-cost-uganda'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-03-26',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -621,8 +621,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['gorilla-safari-lodge', 'gorilla-valley-lodge', 'nkuringo-bwindi-gorilla-lodge', 'rushaga-gorilla-camp'],
     relatedGuideSlugs: ['how-to-get-to-bwindi-from-entebbe', 'uganda-vs-rwanda-gorilla-trekking', 'rushaga-vs-buhoma-vs-ruhija-vs-nkuringo'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-04-02',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -648,8 +648,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['buhoma-lodge', 'ride-4-a-woman-guesthouse', 'mahogany-springs-lodge', 'gorilla-bluff-lodge'],
     relatedGuideSlugs: ['buhoma-complete-visitor-guide', 'how-many-days-do-you-need-in-bwindi', 'complete-guide-gorilla-trekking-bwindi'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-04-09',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -674,8 +674,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'buhoma-lodge', 'clouds-mountain-gorilla-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'buhoma-complete-visitor-guide', 'is-bwindi-safe-for-tourists'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-04-16',
+    updatedDate: '2026-06-20',
   },
 
   // ═══════════════════════════════════════════════
@@ -706,8 +706,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'mahogany-springs-lodge', 'silverback-lodge', 'clouds-mountain-gorilla-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['best-midrange-lodges-bwindi', 'which-bwindi-lodge-is-right-for-you', 'gorilla-trekking-cost-uganda'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-04-23',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -733,8 +733,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['buhoma-lodge', 'rushaga-gorilla-camp', 'gorilla-valley-lodge', 'nkuringo-bwindi-gorilla-lodge', 'ruhija-gorilla-lodge'],
     relatedGuideSlugs: ['best-luxury-lodges-bwindi', 'best-budget-lodges-bwindi', 'which-bwindi-lodge-is-right-for-you'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-04-30',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -760,8 +760,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['ichumbi-gorilla-lodge', 'ride-4-a-woman-guesthouse', 'gorilla-bluff-lodge'],
     relatedGuideSlugs: ['best-midrange-lodges-bwindi', 'gorilla-trekking-cost-uganda', 'which-bwindi-lodge-is-right-for-you'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-05-07',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -785,8 +785,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'ichumbi-gorilla-lodge', 'clouds-mountain-gorilla-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['best-luxury-lodges-bwindi', 'best-midrange-lodges-bwindi', 'best-budget-lodges-bwindi', 'rushaga-vs-buhoma-vs-ruhija-vs-nkuringo'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-05-14',
+    updatedDate: '2026-06-20',
   },
 
   // ═══════════════════════════════════════════════
@@ -815,8 +815,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'silverback-lodge'],
     relatedGuideSlugs: ['how-difficult-is-gorilla-trekking', 'complete-guide-gorilla-trekking-bwindi', 'what-to-pack-gorilla-trekking'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-05-21',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -840,8 +840,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'mahogany-springs-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['gorilla-trekking-cost-uganda', 'complete-guide-gorilla-trekking-bwindi', 'what-happens-gorilla-trekking-day'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-05-28',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -865,8 +865,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['gorilla-safari-lodge', 'buhoma-lodge', 'rushaga-gorilla-camp'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'what-happens-gorilla-trekking-day', 'is-gorilla-trekking-worth-it'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-06-04',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -891,8 +891,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'ride-4-a-woman-guesthouse'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'things-to-do-buhoma-besides-gorilla-trekking', 'gorilla-trekking-cost-uganda'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-06-11',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -915,8 +915,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['buhoma-lodge', 'mahogany-springs-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['what-to-pack-gorilla-trekking', 'best-time-to-visit-bwindi', 'what-happens-gorilla-trekking-day'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-06-18',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -939,8 +939,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['are-gorillas-dangerous-safety-guide', 'photography-tips-gorilla-trekking', 'what-happens-gorilla-trekking-day'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-06-25',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -964,8 +964,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['things-to-do-buhoma-besides-gorilla-trekking', 'complete-guide-gorilla-trekking-bwindi', 'gorilla-trekking-cost-uganda'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-07-02',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -990,8 +990,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['mahogany-springs-lodge', 'buhoma-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'how-to-get-to-bwindi-from-entebbe', 'gorilla-trekking-cost-uganda'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-07-09',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -1014,8 +1014,8 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['sanctuary-gorilla-forest-camp', 'clouds-mountain-gorilla-lodge', 'gorilla-safari-lodge'],
     relatedGuideSlugs: ['uganda-vs-rwanda-gorilla-trekking', 'complete-guide-gorilla-trekking-bwindi', 'how-to-get-to-bwindi-from-kigali'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-07-16',
+    updatedDate: '2026-06-20',
   },
 
   {
@@ -1040,8 +1040,157 @@ export const guides: Guide[] = [
     relatedLodgeSlugs: ['buhoma-lodge', 'silverback-lodge', 'gorilla-bluff-lodge'],
     relatedGuideSlugs: ['what-to-pack-gorilla-trekking', 'how-difficult-is-gorilla-trekking', 'complete-guide-gorilla-trekking-bwindi'],
     image: '/images/placeholder.svg',
-    publishedDate: '2025-01-15',
-    updatedDate: '2025-05-30',
+    publishedDate: '2025-07-23',
+    updatedDate: '2026-06-20',
+  },
+
+  {
+    slug: 'best-time-to-visit-uganda',
+    title: 'When Is the Best Time to Visit Uganda for Gorilla Trekking?',
+    seoTitle: 'Best Time to Visit Uganda for Gorilla Trekking',
+    metaDescription: 'Gorilla trekking in Bwindi is possible year-round. The best months are June–September and January — dry trails, clear skies, and easier permits.',
+    category: 'gorilla-trekking',
+    quickAnswer: 'The best time to visit Uganda for gorilla trekking is during the two dry seasons: June to September and December to February. Trails are firmer, mornings are clearer, and photography conditions are at their best. Gorillas are present in Bwindi year-round — the rainy seasons also have real advantages: fewer crowds, lower lodge prices, and a vividly green forest.',
+    shortDescription: 'A season-by-season guide to planning your Uganda gorilla trek — dry season advantages, wet season trade-offs, and a month-by-month quick reference.',
+    sections: [
+      {
+        id: 'ugandas-seasons',
+        title: "Uganda's Two Dry and Two Wet Seasons",
+        content: "Uganda sits on the equator, which means there are no winters or summers — only alternating wet and dry periods. Bwindi Impenetrable National Park, at elevations between 1,160 and 2,607 metres, stays cool throughout the year. Expect temperatures of 7–20°C at the forest floor regardless of when you visit.\n\nThe two dry seasons are June to September (the long dry season) and December to February (the short dry season). The two wet seasons run from March to May and from October to November. \"Dry\" in Bwindi is relative — the forest generates its own rainfall — but the distinction matters significantly for trekking conditions.\n\nAccording to the Uganda Tourism Board Annual Report for FY 2023–24, hotel occupancy rates across Uganda peak between July and August and again in December, reflecting the strong preference for dry-season travel among international visitors.",
+      },
+      {
+        id: 'peak-season',
+        title: 'Peak Season: June to September',
+        content: "June through September is Uganda's most popular window for gorilla trekking, and for good reason. Paths dry out between rains, river crossings are manageable, and morning cloud clears quickly — important when you want to photograph gorillas at close range.\n\nPermit availability is at its tightest during these months. The Uganda Wildlife Authority (UWA) limits each habituated gorilla family to eight visitors per day, and July and August permits are often fully allocated six to nine months in advance. Book early, and book together with your accommodation — the two are tightly linked.\n\nLodge rates also reach their highest in this window. If your dates are flexible, late June and early September offer peak-season trekking conditions with somewhat more room to negotiate on accommodation.",
+      },
+      {
+        id: 'january-dry-season',
+        title: 'January: The Best-Value Dry Month',
+        content: "January is the most underrated month for gorilla trekking in Bwindi. The short dry season has settled, Christmas crowds have gone, and the forest is cool and clear.\n\nDuring our 11-day stay in January 2026, Bwindi was quieter than at any other time we had visited. Permits were bookable with a few weeks' notice, lodge rates were lower than in July or August, and trek groups were smaller. The difference is noticeable — a group of four trekkers has a fundamentally different experience from a full group of eight.\n\nBreakfast at the Gorilla Bluff Lodge that January morning — avocado, rolex and French toast served on a patterned cloth-covered table — was unhurried in a way that peak season rarely allows. The stillness of a Bwindi morning in January, before the forest woke up, is one of those travel moments that stays with you.",
+      },
+      {
+        id: 'rainy-season',
+        title: 'The Rainy Season — What It Is Really Like',
+        content: "The wet seasons carry a reputation that is partly undeserved. During our 11-day visit to Bwindi in October 2024 — the height of the short rains — trekking ran every day. The gorillas were found each time. The forest in the wet season is extraordinary: dense and dripping, waterfalls running full, the canopy loud with birds.\n\nThe honest trade-offs: paths below the bamboo zone become slippery after heavy rain, leech gaiters are advisable, and afternoon photography can be frustrating when thick cloud closes in. But permit prices stay fixed at 800 USD per person regardless of season, and some lodges do offer lower rates in the quieter months.\n\nProsper, a trekking guide based in Buhoma with years of experience leading treks across all seasons, makes a point that is easy to overlook: gorilla behaviour does not follow the tourist calendar. Families often move more actively during the rains, which sometimes shortens the search — and occasionally produces a more dynamic encounter in dense undergrowth.",
+      },
+      {
+        id: 'month-by-month',
+        title: 'Month-by-Month Quick Reference',
+        content: "January — Short dry season. Excellent trekking conditions, lowest crowds, best permit availability. Our recommended month for value travellers.\n\nFebruary — Dry season continuing. Good conditions, still relatively quiet before the peak season builds.\n\nMarch to May — Long rainy season. Muddy trails but lush scenery, very few tourists, occasional lodge discounts. Rewarding for experienced travellers who embrace the conditions.\n\nJune — Long dry season begins. Excellent conditions, but crowds and prices start rising. Book well in advance.\n\nJuly and August — Peak season. Best trekking weather, highest demand. Permits and lodge rooms scarce. Book six to twelve months ahead.\n\nSeptember — Still dry but late in the season. Good conditions, crowds beginning to ease.\n\nOctober and November — Short rainy season. Wet, vividly green, and quiet. As our October 2024 visit confirmed, trekking still runs every day.\n\nDecember — Mixed. Christmas and New Year bring a surge in visitors. Mid-December to early January is busy; late December is peak demand.",
+      },
+      {
+        id: 'planning',
+        title: 'Practical Planning: Permits, Lodges and Timing',
+        content: "Gorilla trekking permits cost 800 USD per person for foreign non-residents (2026 rate). This fee is fixed by the Uganda Wildlife Authority and does not vary by season. What varies significantly is how far in advance you need to book.\n\nFor July and August, book permits and accommodation six to twelve months ahead. For June and September, four to six months is safer. For January, March to May and October to November, one to three months is usually sufficient — though booking early is always advisable to secure your preferred lodge.\n\nThe sector your permit is assigned to matters as much as the season. If your permit is for Buhoma but you are staying in Rushaga — about two hours away by road — you face an early start that most travellers do not anticipate. Match your lodge to your permit sector. Our full guide to gorilla permits explains the booking process, and our lodge directory lets you filter by sector to find accommodation that puts you in the right place on trek morning.",
+      },
+    ],
+    faq: [
+      {
+        question: 'Can you trek gorillas in Uganda during the rainy season?',
+        answer: 'Yes. The Uganda Wildlife Authority runs gorilla trekking year-round in Bwindi Impenetrable National Park. Rainy season treks are wetter and trails can be muddy, but gorilla families remain in the forest and trekking success rates stay high throughout the year. Our October 2024 visit confirmed that treks operate on even the wettest days.',
+      },
+      {
+        question: 'What is the cheapest time to visit Bwindi?',
+        answer: 'Gorilla permits are a fixed 800 USD per person regardless of season. Lodge rates vary — January, April, and October–November typically offer the most competitive rates and best permit availability. January combines dry-season conditions with low-season lodge prices, making it the best value month overall.',
+      },
+      {
+        question: 'How far in advance should I book gorilla permits?',
+        answer: 'For peak season (June–September and December), book six to twelve months ahead. For January, March–May, and October–November, one to three months is usually sufficient, though earlier is always safer for your preferred lodge.',
+      },
+      {
+        question: 'What temperature should I expect in Bwindi?',
+        answer: 'Bwindi sits at high altitude (1,160–2,607 metres above sea level). Expect temperatures of 7–20°C year-round. Mornings at the trek briefing point are often cold — bring a warm layer regardless of when you visit.',
+      },
+      {
+        question: 'Is January a good time to visit Uganda for gorilla trekking?',
+        answer: 'January is one of the best months to visit Uganda for gorilla trekking. It falls in the short dry season with firm trail conditions, and it is significantly quieter than the June–September peak. Permit availability is better, lodge prices are lower, and trek groups tend to be smaller.',
+      },
+    ],
+    summary: 'The best time to visit Uganda for gorilla trekking is during the dry seasons — June to September and December to February. January stands out as the best-value month, combining dry-season trail conditions with low crowds and competitive lodge rates. The rainy seasons are wetter but rewarding, with fewer tourists and a vividly green Bwindi forest.',
+    relatedLodgeSlugs: ['gorilla-bluff-lodge', 'mahogany-springs-lodge', 'buhoma-lodge'],
+    relatedGuideSlugs: ['complete-guide-gorilla-trekking-bwindi', 'what-to-pack-gorilla-trekking', 'how-difficult-is-gorilla-trekking'],
+    image: '/images/babygorilla-wald.jpg',
+    publishedDate: '2026-06-17',
+    updatedDate: '2026-06-17',
+  },
+
+  // ═══════════════════════════════════════════════
+  // LODGES — ACCOMMODATION COMPARISON
+  // ═══════════════════════════════════════════════
+
+  {
+    slug: 'bwindi-accommodation-guide',
+    title: 'Accommodation in Bwindi: Budget, Mid-Range and Luxury Compared',
+    seoTitle: 'Bwindi Accommodation: Budget to Luxury Compared',
+    metaDescription: 'From community camps at $40/night to exclusive lodges at $1,500, a clear comparison of every category of accommodation in Bwindi Impenetrable National Park.',
+    category: 'lodges',
+    quickAnswer: 'Bwindi Impenetrable National Park has four distinct accommodation categories: budget community camps (from around $40–80 per person per night), mid-range tented camps and lodges ($120–250), upmarket lodges ($250–500), and luxury properties ($500–1,500+). The market is dominated by mid-range and upmarket options. Genuinely affordable guesthouses — common in other East African safari destinations — are rare in Bwindi, which means budget travellers must choose between community-run camps and a significant jump in price.',
+    shortDescription: 'A category-by-category comparison of Bwindi lodges — what each level actually offers, what it costs, where the market gaps are, and how your choice affects local communities and conservation.',
+    sections: [
+      {
+        id: 'accommodation-overview',
+        title: 'What Types of Accommodation Exist in Bwindi?',
+        content: 'Bwindi Impenetrable National Park draws visitors for one reason: mountain gorilla trekking. Every lodge, camp, and guesthouse in the area exists to serve that one-day experience — and yet the range of options spans from canvas-walled community bandas at $40 a night to exclusive ridge-top retreats at $1,500 per person.\n\nFour broad categories define the market. Budget accommodation means community-run camps and social enterprise guesthouses, almost all in the Buhoma sector, catering to travellers who want proximity to the park without a high price. Mid-range covers the bulk of the market — tented safari camps and forest lodges with en-suite facilities, hot water, and meals included, typically from $120 to $250 per person per night. Upmarket lodges sit at $250–500 and offer notably more space, design, and service. Luxury properties, of which Bwindi has a small but impressive cluster, charge $500 to $1,500 or more for the kind of immersive, all-inclusive experience that places the forest at the centre of every hour of your stay.\n\nUnlike the Masai Mara or Serengeti, Bwindi has not developed the broad network of private guesthouses and small hotels that typically sits between community camps and full lodge accommodation. That gap in the market shapes the choices available to travellers significantly — and presents an opportunity for new, sustainably designed developments.',
+      },
+      {
+        id: 'budget-accommodation',
+        title: 'Budget Accommodation in Bwindi: Community Camps and Social Enterprises',
+        content: 'The budget end of the Bwindi accommodation market is, perhaps unusually, also its most community-rooted. The two clearest budget options — Buhoma Community Rest Camp and Ride 4 A Woman Guesthouse — are not simply cheap places to sleep. They are social enterprises whose revenues support local education, healthcare, and economic opportunity.\n\nBuhoma Community Rest Camp is the older of the two. It has operated since 1993 and was among the first community-owned tourism enterprises established after Bwindi became a national park. All revenue is directed into local development. The camp offers safari tents, simple cottages, bandas, and camping. Facilities are basic: shared bathrooms in some categories, limited hot water, and straightforward food. The location, however, is exceptional — a short walk from the Buhoma sector trekking gate, which removes the need for an early morning transfer that guests at more distant lodges must make.\n\nRide 4 A Woman Guesthouse takes a different approach. It is a women-led enterprise in Buhoma where a stay directly funds education, healthcare, and economic programmes for local women. Rooms are clean, the hospitality is warm, and the connection to the surrounding community is tangible. For travellers whose budget is a constraint but whose values align with community impact, this is one of the most purposeful accommodation choices in the Bwindi area.\n\nBudget accommodation in Bwindi is honest about what it is not: there are no spa facilities, no curated menus, and no sunset decks with sweeping views. What it offers instead is authenticity, proximity to the park, and the knowledge that your money is staying inside the community that lives alongside the gorillas.',
+      },
+      {
+        id: 'mid-range-lodges',
+        title: 'Mid-Range Lodges: Comfortable Camps in the Forest',
+        content: 'Mid-range accommodation represents the largest share of options in Bwindi, spanning lodges and tented camps that deliver real comfort — en-suite bathrooms, hot showers, included meals, and attentive service — without the premium charged by the luxury tier.\n\nRushaga Gorilla Camp in the Rushaga sector is a clear example. A tented safari camp 1.5 kilometres from the trekking gate, it charges from around $120 per person per night and offers a campfire atmosphere that feels genuinely connected to the bush. The Rushaga sector has the highest concentration of habituated gorilla families in Bwindi, and the camp\'s proximity to the gate makes early morning logistics straightforward.\n\nBuhoma Lodge offers a different experience within the same price bracket. Its treehouse-style chalets are built within the national park itself, giving guests a forest view from every window. The design is intimate — ten chalets, each individually styled — and the elevated position above the river valley adds a sense of elevation and quiet that is difficult to replicate at busier properties.\n\nFor mid-range travellers, the critical decision is sector: choosing where your permit will take you, then finding accommodation within reasonable distance. Mid-range lodges across all four sectors — Buhoma, Rushaga, Ruhija, and Nkuringo — share broadly similar standards, with the main differences being elevation, views, and the character of the surrounding landscape rather than service quality.',
+      },
+      {
+        id: 'luxury-upmarket-lodges',
+        title: 'Luxury Lodges in Bwindi: Immersive Forest Experiences',
+        content: 'Bwindi has a handful of truly exceptional luxury lodges that justify their prices not simply through high-end finishes but through location and access. These properties are designed around the gorilla encounter — they position you as close as possible to the forest, eliminate every logistical friction, and create an experience in which the park itself is the hotel.\n\nMahogany Springs Lodge on the banks of the Munyaga River in Buhoma is among the most refined. Fourteen suites are arranged along the river, each with a private balcony overlooking the water and the forest beyond. A spa, gourmet kitchen, and attentive service model make it a destination in its own right rather than simply a place to sleep before the trek.\n\nSanctuary Gorilla Forest Camp takes a more immersive approach: it sits inside Bwindi Impenetrable National Park itself, meaning the forest begins immediately outside each tent. Gorillas sometimes pass within metres of the camp. Accommodation is limited, access is restricted, and the experience — waking to birdsong inside one of Africa\'s oldest forests — is genuinely difficult to replicate anywhere else.\n\nClouds Mountain Gorilla Lodge in the Nkuringo sector occupies a ridge position with panoramic views across the Rift Valley to the Virunga volcanoes. The terrain below is some of the most dramatic in Uganda, and the lodge\'s elevated setting means that, on clear mornings, the view rivals the gorilla encounter itself as the memory that stays.\n\nLuxury accommodation in Bwindi typically includes all meals, a gorilla tracking experience, ranger escorts, and often return transfers from the nearest airstrip. At $500–1,500 per person per night, the gorilla trekking permit ($800 per person for foreign non-residents, 2026 rate) represents a relatively modest addition to the overall cost.',
+      },
+      {
+        id: 'the-missing-middle',
+        title: 'The Missing Middle: Why Affordable Guesthouses Are Scarce',
+        content: 'In most established safari destinations across East Africa, the accommodation market operates across a full spectrum — budget backpacker lodges, mid-range guesthouses, and luxury camps coexist within a competitive market. Bwindi is different. The gap between community camps (under $100) and the first tier of private mid-range lodges (from around $120–150) is modest in absolute terms, but the absence of a robust guesthouse layer between them is notable.\n\nSeveral factors explain this. The area around Bwindi is remote — road access was limited for decades, and the infrastructure investment required to build and supply a guesthouse in the area is significantly higher than in more accessible destinations. The dominant visitor profile has historically been international gorilla trekkers with relatively high overall budgets, which created less commercial pressure to develop the lower price point. The national park boundary also constrains where development is permitted.\n\nA management plan assessment of Bwindi Impenetrable National Park identifies the shortage of affordable, private guesthouse-style accommodation as a genuine gap — one that limits access for budget-conscious travellers, including Ugandan domestic visitors, and reduces the economic diversity of the local tourism market. The recommendations point toward new, sustainably designed properties in the buffer zone communities that could bridge the gap without compromising conservation.\n\nFor travellers navigating this gap today, the practical reality is a binary choice: community camps that deliver impact but basic facilities, or private lodges that begin at around $120 and rise steeply. For domestic Ugandan visitors and East African travellers for whom the $800 gorilla permit is already a major expense, the lack of genuinely affordable private accommodation remains a real barrier.',
+      },
+      {
+        id: 'sustainability-community-impact',
+        title: 'Sustainability and Community Impact: How Your Accommodation Choice Matters',
+        content: 'Every gorilla trekking permit sold in Bwindi generates a $10 community development contribution paid directly to communities in the park buffer zone. In 2024–25, with around 60,000 permits sold annually across Uganda\'s gorilla trekking sites, this mechanism distributes meaningful funding to local schools, health centres, and infrastructure projects. But the permit contribution is only one part of the picture — where you sleep may matter as much as the permit you buy.\n\nCommunity-owned accommodation like Buhoma Community Rest Camp recirculates virtually all its revenue locally. A stay at a community-owned property funds the same communities that depend on gorilla conservation for their livelihoods — making the alignment between conservation and community welfare more direct than at a privately-owned international lodge, however well-intentioned.\n\nIn Buhoma village itself, local enterprise reaches well beyond the park gate. During our January 2026 visit, the Bwindi Women Bicycle Project stood out as a visible example of community self-determination: a women-run venture offering bicycle hire, repair, and sales on the main road, with the dense forest rising behind it. Projects like this one — modest in scale, locally owned, and serving a real need — are part of the ecosystem that sustainable tourism makes possible.\n\nThe HopeKitchen project in Buhoma, where a community kitchen was being constructed with freshly plastered walls and a newly fitted door between the storage room and the cooking space, is another data point. These infrastructure investments are funded, at least in part, by the revenue that tourism brings to Buhoma — revenue that flows through accommodation bookings, porter fees, and the daily movement of visitors into and out of the village.\n\nAt Nicholas\'s orphanage a short walk from the park gate, teenagers gathered in the courtyard during our January 2026 visit. Two young people in bright clothing posed confidently — pleased to be photographed in a place where smartphones are a rarity and being seen matters. The proximity of that courtyard to the gorilla trekking gate is not incidental. Conservation and community in Bwindi are not separate projects. They occupy the same ground.',
+      },
+      {
+        id: 'which-category-is-right',
+        title: 'Which Accommodation Category Is Right for You?',
+        content: 'The right choice depends on three things: your overall budget including the permit, your priorities for comfort and experience, and how much you want your accommodation choice itself to generate community impact.\n\nIf your total Bwindi budget (permit plus accommodation, one night) is under $1,000, budget community accommodation is the most practical and arguably the most rewarding option. You will sleep simply, but you will be embedded in the community, close to the gate, and spending money in the most direct way possible.\n\nIf your budget is $1,000–1,500 total, mid-range accommodation gives you en-suite comfort, included meals, and a proper bed after an exhausting trek. Rushaga Gorilla Camp, Buhoma Lodge, and comparable properties across the four sectors offer genuine value at this level. The experience gap between a good mid-range property and the next tier up is narrower than the price gap suggests.\n\nIf your total budget exceeds $1,500, upmarket and luxury accommodation adds meaningful things: a location that eliminates trek-morning logistics, design and food that are themselves memorable, and in some cases an inside-the-park position that transforms the entire visit. Mahogany Springs, Sanctuary Gorilla Forest Camp, and Clouds Mountain Gorilla Lodge are not simply expensive versions of mid-range properties — they are categorically different experiences.\n\nOne practical note for all categories: match your accommodation to your permit sector. A lodge in Buhoma with a Rushaga permit means a two-hour drive before your 7:30 AM briefing. The sectors are not interchangeable, and the logistics on trek morning matter more than almost any other factor.',
+      },
+    ],
+    faq: [
+      {
+        question: 'What is the cheapest accommodation in Bwindi Impenetrable National Park?',
+        answer: 'The most affordable options are the community-owned properties: Buhoma Community Rest Camp and Ride 4 A Woman Guesthouse, both in the Buhoma sector, with rates from around $40–80 per person per night. Both are social enterprises — your stay funds local development and community programmes directly alongside the gorilla conservation mission.',
+      },
+      {
+        question: 'Do Bwindi lodges include meals?',
+        answer: 'Most mid-range, upmarket, and luxury lodges in Bwindi include all meals in their rates — full board is the standard at properties from around $120 per person upward. Budget community camps typically offer meals at an additional cost, or provide a basic self-catering option. Always confirm at booking what is included.',
+      },
+      {
+        question: 'Is there budget accommodation near the Rushaga gorilla trekking gate?',
+        answer: 'The budget accommodation market in Bwindi is concentrated in Buhoma, in the north of the park. The Rushaga sector in the south has fewer budget options — the most accessible mid-range property near the gate is Rushaga Gorilla Camp, from around $120 per person per night. Travelling to Rushaga from Buhoma-based budget accommodation on trek morning involves a two-hour road transfer.',
+      },
+      {
+        question: 'Which Bwindi lodges are inside the national park?',
+        answer: 'Sanctuary Gorilla Forest Camp is the best-known lodge situated within the park boundary itself. Buhoma Lodge is also positioned inside or immediately adjacent to the park in the Buhoma sector. Most other lodges are in the buffer zone — close to the park gates but outside the formal boundary.',
+      },
+      {
+        question: 'Does my accommodation choice affect conservation in Bwindi?',
+        answer: 'Yes, meaningfully. Community-owned properties recirculate revenue directly into the local communities that live alongside the gorillas — creating an alignment between tourism income and conservation. All lodges benefit from the presence of the gorillas; community-owned and social enterprise properties distribute that benefit more locally. Additionally, $10 from every gorilla permit goes to a community development fund regardless of where you stay.',
+      },
+    ],
+    summary: 'Bwindi accommodation spans four clear categories: budget community camps (from $40), mid-range lodges ($120–250), upmarket properties ($250–500), and luxury lodges ($500–1,500+). The market lacks a mid-level guesthouse layer common in other East African destinations — a gap that particularly affects domestic visitors and budget travellers. Community-owned properties in Buhoma offer the strongest alignment between accommodation spending and local conservation impact.',
+    relatedLodgeSlugs: ['buhoma-community-rest-camp', 'ride-4-a-woman-guesthouse', 'rushaga-gorilla-camp', 'mahogany-springs-lodge', 'sanctuary-gorilla-forest-camp'],
+    relatedGuideSlugs: ['which-bwindi-lodge-is-right-for-you', 'best-luxury-lodges-bwindi', 'best-budget-lodges-bwindi', 'rushaga-vs-buhoma-vs-ruhija-vs-nkuringo'],
+    image: '/images/og-image.jpg',
+    publishedDate: '2026-06-21',
+    updatedDate: '2026-06-21',
   },
 ];
 

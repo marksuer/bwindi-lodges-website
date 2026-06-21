@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "bwindi-dev",
-      "runtimeExecutable": "/tmp/bwindi-dev.sh",
-      "runtimeArgs": ["3001"],
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["/tmp/bwindi-dev.js", "3001"],
       "port": 3001
     }
   ]

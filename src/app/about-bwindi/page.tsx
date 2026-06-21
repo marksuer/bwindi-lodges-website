@@ -66,6 +66,7 @@ const exploreLinks = [
   { title: 'Nkuringo Sector', href: '/about-bwindi/nkuringo-lodges', description: 'Lodges near the dramatic western ridge of Bwindi.' },
   { title: 'Ruhija Sector', href: '/about-bwindi/ruhija-lodges', description: 'Lodges near the highest-altitude trekking sector.' },
   { title: 'Best Time to Visit', href: '/about-bwindi/best-time-to-visit', description: 'Seasonal guide to weather, crowds and permit availability.' },
+  { title: 'Month-by-Month Guide', href: '/guides/best-time-to-visit-uganda', description: 'Detailed month-by-month guide to Uganda weather and gorilla trekking conditions.' },
   { title: 'How to Get There', href: '/about-bwindi/how-to-get-to-bwindi', description: 'Road, air and transfer options from Kampala and Entebbe.' },
   { title: 'Gorilla Permits', href: '/about-bwindi/gorilla-permits', description: 'Pricing, booking and practical permit information.' },
   { title: 'Uganda Safari', href: '/about-bwindi/uganda-safari', description: 'Combine Bwindi with other Ugandan safari destinations.' },
@@ -184,8 +185,31 @@ export default function AboutBwindiPage() {
         </div>
       </section>
 
+      {/* Quick navigation */}
+      <nav aria-label="Page sections" className="border-b border-sand/40 bg-cream/70 backdrop-blur-sm sticky top-16 z-10">
+        <div className="mx-auto max-w-7xl overflow-x-auto px-4 sm:px-6 lg:px-8">
+          <ul className="flex gap-6 py-3 text-sm whitespace-nowrap">
+            {[
+              { label: 'Overview', href: '#overview' },
+              { label: 'Geography', href: '#geography' },
+              { label: 'Wildlife', href: '#wildlife' },
+              { label: 'Batwa People', href: '#batwa' },
+              { label: 'Trekking Sectors', href: '#sectors' },
+              { label: 'Explore', href: '#explore' },
+              { label: 'FAQ', href: '#faq' },
+            ].map(({ label, href }) => (
+              <li key={href}>
+                <a href={href} className="font-medium text-dark/60 transition-colors hover:text-forest">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+
       {/* What is Bwindi? */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section id="overview" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-3 lg:gap-16">
           <div className="lg:col-span-2">
             <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
@@ -258,7 +282,7 @@ export default function AboutBwindiPage() {
       </section>
 
       {/* Geography & Climate */}
-      <section className="bg-sand/30">
+      <section id="geography" className="bg-sand/30">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="mx-auto max-w-3xl">
             <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
@@ -300,7 +324,7 @@ export default function AboutBwindiPage() {
       </section>
 
       {/* Wildlife */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section id="wildlife" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl">
           <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
             Wildlife
@@ -343,8 +367,33 @@ export default function AboutBwindiPage() {
         </div>
       </section>
 
+      {/* Batwa Cultural Heritage */}
+      <section id="batwa" className="bg-sand/30">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
+              The Batwa People &amp; Cultural Heritage
+            </h2>
+            <div className="mt-8 space-y-5 text-dark/80 leading-relaxed">
+              <p>
+                Long before Bwindi became a national park, the forest was the ancestral home of the Batwa — an indigenous hunter-gatherer people who had lived in and around the Impenetrable Forest for thousands of years. The Batwa relied on the forest for food, medicine, shelter, and spiritual identity, developing an intimate knowledge of its plants, animals, and ecology that remains unmatched.
+              </p>
+              <p>
+                When Bwindi was gazetted as a national park in 1991, the Batwa were displaced from their traditional forest homeland without compensation or land replacement. This displacement had profound social and economic consequences that continue to affect Batwa communities today. Many Batwa families live in marginalised conditions in villages at the edges of the park, facing challenges around land rights, healthcare, and education.
+              </p>
+              <p>
+                Several conservation and community organisations are working to support Batwa wellbeing and cultural preservation. The Batwa Cultural Trail, operated near Buhoma and Mgahinga, offers visitors a guided immersive experience of traditional Batwa forest life — including foraging, honey gathering, fire-making, and storytelling — led by Batwa community members themselves. Revenue from the trail supports Batwa families directly.
+              </p>
+              <p>
+                Engaging with Batwa culture is one of the most meaningful additions to a Bwindi visit, providing context for both the forest&apos;s human history and the complex relationship between conservation and indigenous rights. Many lodges in the Buhoma and Nkuringo sectors can arrange Batwa Cultural Trail visits as part of your stay.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* The Four Trekking Sectors */}
-      <section className="bg-sand/30">
+      <section id="sectors">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
@@ -391,7 +440,7 @@ export default function AboutBwindiPage() {
       </section>
 
       {/* Explore More About Bwindi */}
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section id="explore" className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-serif text-3xl font-bold text-forest sm:text-4xl">
             Explore More About Bwindi
@@ -436,7 +485,7 @@ export default function AboutBwindiPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="bg-sand/30">
+      <section id="faq" className="bg-sand/30">
         <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <h2 className="text-center font-serif text-3xl font-bold text-forest sm:text-4xl">
             Frequently Asked Questions

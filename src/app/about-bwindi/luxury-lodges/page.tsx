@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Luxury Lodges in Bwindi — Premium Gorilla Trekking Accommodation',
+  title: 'Luxury Lodges in Bwindi — Premium Safari Stays',
   description:
     'Explore the finest luxury lodges near Bwindi Impenetrable National Park. Discover world-class tented camps, stone cottages with volcano views, and exclusive gorilla trekking experiences.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Sanctuary Gorilla Forest Camp',
     'Clouds Mountain Gorilla Lodge',
   ],
+  openGraph: {
+    title: 'Luxury Lodges in Bwindi — Premium Safari Stays',
+    description: 'Explore the finest luxury lodges near Bwindi Impenetrable National Park. Discover world-class tented camps, stone cottages with volcano views, and exclusive gorilla trekking experiences.',
+    url: `${siteConfig.url}/about-bwindi/luxury-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Luxury Lodges in Bwindi — Premium Safari Stays' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Luxury Lodges in Bwindi — Premium Safari Stays',
+    description: 'Explore the finest luxury lodges near Bwindi Impenetrable National Park. Discover world-class tented camps, stone cottages with volcano views, and exclusive gorilla trekking experiences.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/luxury-lodges` },
 };
 
 const jsonLd = {

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { lodges, getLodgeBySlug, getRelatedLodges } from '@/data/lodges';
 import { siteConfig } from '@/data/site-config';
 import FallbackImage from '@/components/FallbackImage';
+import { fetchAllLodgeImages, resolveLodgeImage, resolveLodgeGallery } from '@/lib/supabase-images';
 
 export function generateStaticParams() {
   return lodges.map((lodge) => ({ slug: lodge.slug }));
@@ -18,7 +19,7 @@ export async function generateMetadata({
   const lodge = getLodgeBySlug(slug);
   if (!lodge) return {};
 
-  const title = `${lodge.name} — ${lodge.sector} Sector`;
+  const title = lodge.seoTitle ?? `${lodge.name} — ${lodge.sector} Sector`;
   const description = lodge.shortDescription;
 
   return {
@@ -74,6 +75,9 @@ export default async function LodgeDetailPage({
   if (!lodge) notFound();
 
   const relatedLodges = getRelatedLodges(lodge, 3);
+  const imageOverrides = await fetchAllLodgeImages();
+  const lodgeImage = resolveLodgeImage(imageOverrides, lodge.slug, lodge.image);
+  const lodgeGallery = resolveLodgeGallery(imageOverrides, lodge.slug, lodge.gallery);
 
   const lodgingBusinessSchema = {
     '@context': 'https://schema.org',
@@ -157,7 +161,7 @@ export default async function LodgeDetailPage({
           <p className="mt-3 text-lg text-dark/70">{lodge.priceRange}</p>
           <div className="mt-8 overflow-hidden rounded-xl">
             <FallbackImage
-              src={lodge.image}
+              src={lodgeImage}
               alt={lodge.name}
               className="h-72 w-full object-cover sm:h-96"
             />
@@ -167,7 +171,7 @@ export default async function LodgeDetailPage({
         {/* Gallery */}
         <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
-            {lodge.gallery.slice(0, 4).map((img, i) => (
+            {lodgeGallery.slice(0, 4).map((img, i) => (
               <div key={i} className="overflow-hidden rounded-lg">
                 <FallbackImage
                   src={img}
@@ -235,6 +239,29 @@ export default async function LodgeDetailPage({
                 <p className="text-dark/80 leading-relaxed">{lodge.dining}</p>
               </section>
 
+              {/* Permit & Experiences callout */}
+              <div className="rounded-xl border border-safari/30 bg-sand/20 p-6">
+                <h3 className="font-serif text-lg font-semibold text-forest mb-3">Planning Your Trek</h3>
+                <p className="text-sm text-dark/75 leading-relaxed mb-3">
+                  Staying at {lodge.name} puts you close to the <strong>{lodge.sector} sector</strong> trailhead — the briefing starts at 7:30 a.m.
+                </p>
+                <p className="text-sm text-dark/75 leading-relaxed mb-3">
+                  A gorilla trekking permit costs <strong>$800 per person</strong> and is booked separately through the Uganda Wildlife Authority (UWA) — not included in your lodge rate. <strong>$10 from each permit</strong> goes directly to local communities surrounding Bwindi, linking conservation with the livelihoods of the people who live alongside the gorillas.
+                </p>
+                <p className="text-xs text-dark/40 mb-4">
+                  Source: Uganda Wildlife Authority (ugandawildlife.org) — permit prices subject to change.
+                </p>
+                <div className="flex flex-wrap gap-3">
+                  <Link href="/about-bwindi/gorilla-permits" className="inline-flex items-center gap-1.5 rounded-lg bg-forest px-4 py-2 text-sm font-medium text-cream transition-colors hover:bg-olive">
+                    <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25zM6.75 12h.008v.008H6.75V12zm0 3h.008v.008H6.75V15zm0 3h.008v.008H6.75V18z" /></svg>
+                    Gorilla Permit Guide
+                  </Link>
+                  <Link href="/experiences" className="inline-flex items-center gap-1.5 rounded-lg border border-forest px-4 py-2 text-sm font-medium text-forest transition-colors hover:bg-forest hover:text-cream">
+                    All Bwindi Experiences
+                  </Link>
+                </div>
+              </div>
+
               <section>
                 <h2 className="font-serif text-2xl font-semibold text-forest mb-6">Activities</h2>
                 <ul className="grid gap-3 sm:grid-cols-2">
@@ -285,6 +312,27 @@ export default async function LodgeDetailPage({
                       </summary>
                       <div className="px-6 pb-5 text-dark/70 leading-relaxed">{f.answer}</div>
                     </details>
+                  ))}
+                </div>
+              </section>
+
+              {/* Further Reading */}
+              <section>
+                <h2 className="font-serif text-2xl font-semibold text-forest mb-6">Further Reading</h2>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {[
+                    { href: '/guides/complete-guide-gorilla-trekking-bwindi', label: 'Complete Guide to Gorilla Trekking in Bwindi', desc: 'Everything you need to know before you go.' },
+                    { href: '/guides/what-to-pack-gorilla-trekking', label: 'What to Pack for Gorilla Trekking', desc: 'The definitive packing list for the trek.' },
+                    { href: '/guides/how-difficult-is-gorilla-trekking', label: 'How Difficult Is Gorilla Trekking?', desc: 'Fitness requirements and what to expect.' },
+                    { href: '/guides/best-time-to-visit-uganda', label: 'Best Time to Visit Uganda', desc: 'Month-by-month guide to seasons and permits.' },
+                  ].map(({ href, label, desc }) => (
+                    <Link key={href} href={href} className="group flex gap-3 rounded-xl border border-sand/60 bg-cream p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+                      <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+                      <div>
+                        <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">{label}</p>
+                        <p className="mt-0.5 text-xs text-dark/50">{desc}</p>
+                      </div>
+                    </Link>
                   ))}
                 </div>
               </section>

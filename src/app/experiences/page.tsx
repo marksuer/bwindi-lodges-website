@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { experiences } from '@/data/experiences';
 import { siteConfig } from '@/data/site-config';
@@ -67,8 +68,15 @@ export default function ExperiencesPage() {
       />
 
       {/* Hero Banner */}
-      <section className="relative flex h-64 items-end bg-forest">
-        <div className="absolute inset-0 bg-gradient-to-b from-forest/80 to-forest" />
+      <section className="relative flex h-64 items-end">
+        <Image
+          src="/images/2601_HopeOnTheRoad_Uganda_@LaurentBiel--193.jpg"
+          alt="Mountain gorilla trekking experience in Bwindi Impenetrable National Park"
+          fill
+          className="object-cover object-center"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-forest/60 to-forest/80" />
         <div className="relative mx-auto w-full max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">
           <nav className="mb-4 flex items-center gap-2 text-sm text-cream/60">
             <Link href="/" className="transition-colors hover:text-sand">
@@ -103,31 +111,51 @@ export default function ExperiencesPage() {
                     isEven ? 'lg:direction-rtl' : ''
                   }`}
                 >
-                  {/* Image placeholder */}
+                  {/* Experience image */}
                   <div
                     className={`${
                       isEven ? 'lg:order-2' : ''
                     }`}
                   >
-                    <div
-                      className={`flex h-80 items-center justify-center rounded-xl ${
-                        index % 2 === 0 ? 'bg-olive' : 'bg-safari'
-                      }`}
-                    >
-                      <svg
-                        className="h-16 w-16 text-cream/30"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                        strokeWidth={1}
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="m2.25 15.75 5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0 0 22.5 18.75V5.25A2.25 2.25 0 0 0 20.25 3H3.75A2.25 2.25 0 0 0 1.5 5.25v13.5A2.25 2.25 0 0 0 3.75 21Z"
+                    {index === 0 ? (
+                      <div className="relative h-80 overflow-hidden rounded-xl">
+                        <Image
+                          src="/images/babygorilla-wald.jpg"
+                          alt="Mountain gorilla in Bwindi Impenetrable Forest"
+                          fill
+                          className="object-cover"
                         />
-                      </svg>
-                    </div>
+                      </div>
+                    ) : index === 1 ? (
+                      <div className="relative h-80 overflow-hidden rounded-xl">
+                        <Image
+                          src="/images/2601_HopeOnTheRoad_Uganda_@LaurentBiel--193.jpg"
+                          alt="Gorilla trekking experience in Bwindi, Uganda"
+                          fill
+                          className="object-cover object-center"
+                        />
+                      </div>
+                    ) : (
+                      <div
+                        className={`flex h-80 items-center justify-center rounded-xl ${
+                          index % 2 === 0 ? 'bg-olive' : 'bg-safari'
+                        }`}
+                      >
+                        <svg
+                          className="h-16 w-16 text-cream/30"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          strokeWidth={1}
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="m2.25 15.75 5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0 0 22.5 18.75V5.25A2.25 2.25 0 0 0 20.25 3H3.75A2.25 2.25 0 0 0 1.5 5.25v13.5A2.25 2.25 0 0 0 3.75 21Z"
+                          />
+                        </svg>
+                      </div>
+                    )}
                   </div>
 
                   {/* Content */}
@@ -236,6 +264,27 @@ export default function ExperiencesPage() {
               </article>
             );
           })}
+        </div>
+      </section>
+
+      {/* Planning Links */}
+      <section className="border-t border-sand/30 bg-cream/50 py-12">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <h2 className="font-serif text-2xl font-bold text-forest">Plan Your Bwindi Trip</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-3">
+            <Link href="/about-bwindi/gorilla-permits" className="group rounded-xl border border-sand/60 bg-white p-5 transition-all hover:border-safari/40 hover:shadow-sm">
+              <p className="font-serif font-semibold text-forest group-hover:text-safari">Gorilla Permits</p>
+              <p className="mt-1 text-sm text-dark/55">Booking, prices, and what to expect — $800 per person</p>
+            </Link>
+            <Link href="/guides/best-time-to-visit-uganda" className="group rounded-xl border border-sand/60 bg-white p-5 transition-all hover:border-safari/40 hover:shadow-sm">
+              <p className="font-serif font-semibold text-forest group-hover:text-safari">Best Time to Visit</p>
+              <p className="mt-1 text-sm text-dark/55">Season-by-season guide — dry season vs. rainy season</p>
+            </Link>
+            <Link href="/lodges" className="group rounded-xl border border-sand/60 bg-white p-5 transition-all hover:border-safari/40 hover:shadow-sm">
+              <p className="font-serif font-semibold text-forest group-hover:text-safari">Find a Lodge</p>
+              <p className="mt-1 text-sm text-dark/55">Compare lodges by sector, budget, and comfort level</p>
+            </Link>
+          </div>
         </div>
       </section>
 

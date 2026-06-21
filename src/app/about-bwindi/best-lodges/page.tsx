@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Best Lodges in Bwindi Impenetrable Forest — Top Picks for 2025',
+  title: 'Best Lodges in Bwindi — Top Picks 2026',
   description:
     'Discover the best lodges near Bwindi Impenetrable National Park. Compare luxury, midrange, and budget accommodation by sector, price, and gorilla trekking access.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Bwindi hotels',
     'gorilla trekking lodges Uganda',
   ],
+  openGraph: {
+    title: 'Best Lodges in Bwindi — Top Picks 2026',
+    description: 'Discover the best lodges near Bwindi Impenetrable National Park. Compare luxury, midrange, and budget accommodation by sector, price, and gorilla trekking access.',
+    url: `${siteConfig.url}/about-bwindi/best-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Best Lodges in Bwindi — Top Picks 2026' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Best Lodges in Bwindi — Top Picks 2026',
+    description: 'Discover the best lodges near Bwindi Impenetrable National Park. Compare luxury, midrange, and budget accommodation by sector, price, and gorilla trekking access.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/best-lodges` },
 };
 
 const jsonLd = {
@@ -77,10 +93,10 @@ export default function BestLodgesPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <InfoPageLayout title="Best Lodges in Bwindi" breadcrumb="Best Lodges">
         <p className="text-lg leading-relaxed">
-          Bwindi Impenetrable National Park sits in south-western Uganda, surrounded by rural communities and some of the most atmospheric accommodation in East Africa. Whether you are looking for a luxury tented camp inside the forest, a comfortable midrange lodge with volcano views, or an affordable eco-camp for birders and backpackers, there is a Bwindi lodge to match your style and budget.
+          These are the lodges we recommend first — properties we would book for our own families. Our editorial picks are based on three criteria: <strong>location relative to the sector gate</strong>, <strong>the quality of the on-the-ground experience</strong>, and <strong>value for what you pay</strong>. We do not list every lodge in Bwindi here; for a complete directory, see our <Link href="/about-bwindi/lodges-in-bwindi">full accommodation guide</Link>.
         </p>
         <p>
-          This guide highlights our top picks, explains how the four trekking sectors differ, and helps you decide where to stay based on your gorilla trekking permit, budget, and travel preferences.
+          Our picks span all four trekking sectors and all three budget tiers. Each one has been assessed on its own terms: a budget pick earns its place by being clean, well-run, and fairly priced, not by comparison to a luxury camp. We update this list annually.
         </p>
 
         <h2>Our Top Picks</h2>
@@ -211,6 +227,33 @@ export default function BestLodgesPage() {
               Yes. Staying close to your assigned trekking sector gate means less travel on the morning of your trek. The briefing starts at 7:30 a.m., so a short transfer gives you more rest and a more relaxed start to the day.
             </p>
           </details>
+        </div>
+
+        <div className="not-prose mt-10 border-t border-sand/40 pt-8">
+          <h2 className="font-serif text-xl font-semibold text-forest mb-5">Further Reading</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+                        <Link href="/guides/which-bwindi-lodge-is-right-for-you" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Which Bwindi Lodge Is Right for You?</p>
+                <p className="mt-0.5 text-xs text-dark/50">A decision guide to help you choose by sector and style.</p>
+              </div>
+            </Link>
+            <Link href="/guides/rushaga-vs-buhoma-vs-ruhija-vs-nkuringo" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Rushaga vs Buhoma vs Ruhija vs Nkuringo</p>
+                <p className="mt-0.5 text-xs text-dark/50">Sector-by-sector comparison to pick the right area.</p>
+              </div>
+            </Link>
+            <Link href="/guides/how-many-days-do-you-need-in-bwindi" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">How Many Days Do You Need in Bwindi?</p>
+                <p className="mt-0.5 text-xs text-dark/50">Plan your itinerary with the right amount of time.</p>
+              </div>
+            </Link>
+          </div>
         </div>
       </InfoPageLayout>
     </>

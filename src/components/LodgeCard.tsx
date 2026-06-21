@@ -8,7 +8,8 @@ const budgetBadgeStyle: Record<Lodge['budget'], string> = {
   Budget: 'bg-olive/80 text-cream',
 };
 
-export default function LodgeCard({ lodge }: { lodge: Lodge }) {
+export default function LodgeCard({ lodge, overrideImage }: { lodge: Lodge; overrideImage?: string }) {
+  const imageSrc = overrideImage || lodge.image;
   return (
     <Link
       href={`/lodges/${lodge.slug}`}
@@ -16,7 +17,7 @@ export default function LodgeCard({ lodge }: { lodge: Lodge }) {
     >
       <div className="relative h-56 overflow-hidden rounded-t-xl bg-olive">
         <FallbackImage
-          src={lodge.image}
+          src={imageSrc}
           alt={lodge.name}
           className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
         />

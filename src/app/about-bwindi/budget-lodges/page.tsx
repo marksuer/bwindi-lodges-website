@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Budget Lodges in Bwindi — Affordable Gorilla Trekking Accommodation',
+  title: 'Budget Lodges Bwindi — Affordable Gorilla Trekking',
   description:
     'Find affordable lodges and camps near Bwindi Impenetrable National Park. Budget-friendly accommodation for gorilla trekking without compromising on experience.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Bwindi budget hotels',
     'backpacker accommodation Bwindi',
   ],
+  openGraph: {
+    title: 'Budget Lodges Bwindi — Affordable Gorilla Trekking',
+    description: 'Find affordable lodges and camps near Bwindi Impenetrable National Park. Budget-friendly accommodation for gorilla trekking without compromising on experience.',
+    url: `${siteConfig.url}/about-bwindi/budget-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Budget Lodges Bwindi — Affordable Gorilla Trekking' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Budget Lodges Bwindi — Affordable Gorilla Trekking',
+    description: 'Find affordable lodges and camps near Bwindi Impenetrable National Park. Budget-friendly accommodation for gorilla trekking without compromising on experience.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/budget-lodges` },
 };
 
 const jsonLd = {

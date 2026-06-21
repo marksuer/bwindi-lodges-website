@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Gorilla Trekking in Bwindi Impenetrable Forest — Complete Guide',
+  title: 'Gorilla Trekking in Bwindi — Complete Guide 2026',
   description:
     'Everything you need to know about gorilla trekking in Bwindi Impenetrable National Park, Uganda. Learn about permits, what to expect, fitness requirements, packing lists, and tips for the best gorilla encounter.',
   keywords: [
@@ -13,6 +15,21 @@ export const metadata: Metadata = {
     'gorilla trekking what to expect',
     'gorilla trekking tips',
   ],
+  openGraph: {
+    title: 'Gorilla Trekking in Bwindi — Complete Guide 2026',
+    description: 'Everything you need to know about gorilla trekking in Bwindi Impenetrable National Park, Uganda. Learn about permits, what to expect, fitness requirements, packing lists, and tips for the best gorilla encounter.',
+    url: `${siteConfig.url}/about-bwindi/gorilla-trekking`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Gorilla Trekking in Bwindi — Complete Guide 2026' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gorilla Trekking in Bwindi — Complete Guide 2026',
+    description: 'Everything you need to know about gorilla trekking in Bwindi Impenetrable National Park, Uganda. Learn about permits, what to expect, fitness requirements, packing lists, and tips for the best gorilla encounter.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/gorilla-trekking` },
 };
 
 const jsonLd = {
@@ -91,6 +108,18 @@ export default function GorillaTrekkingPage() {
         <p className="text-lg leading-relaxed">
           Gorilla trekking in Bwindi Impenetrable National Park is one of the most extraordinary wildlife experiences on Earth. Uganda is home to roughly half of the world&apos;s remaining mountain gorillas, and Bwindi — a UNESCO World Heritage Site — shelters over 450 individuals across more than 20 habituated family groups. Encountering these gentle giants in their misty rainforest habitat is a profoundly moving, once-in-a-lifetime adventure.
         </p>
+
+        <div className="not-prose my-8 overflow-hidden rounded-xl">
+          <Image
+            src="/images/babygorilla-wald.jpg"
+            alt="Young mountain gorilla in Bwindi Impenetrable Forest, Uganda"
+            width={1200}
+            height={675}
+            className="w-full object-cover"
+            priority
+          />
+          <p className="mt-2 text-center text-xs text-dark/40">Mountain gorilla in Bwindi Impenetrable National Park, Uganda</p>
+        </div>
 
         <h2>What Is Gorilla Trekking?</h2>
         <p>
@@ -232,6 +261,33 @@ export default function GorillaTrekkingPage() {
               Yes, gorilla trekking in Bwindi is available every day of the year. The dry seasons (June to September and December to February) offer easier trail conditions, but the wet season can mean fewer crowds and lush, vibrant scenery. Read our <Link href="/about-bwindi/best-time-to-visit" className="text-safari hover:underline">best time to visit guide</Link> for seasonal details.
             </p>
           </details>
+        </div>
+
+        <div className="not-prose mt-10 border-t border-sand/40 pt-8">
+          <h2 className="font-serif text-xl font-semibold text-forest mb-5">Further Reading</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+                        <Link href="/guides/complete-guide-gorilla-trekking-bwindi" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Complete Guide to Gorilla Trekking in Bwindi</p>
+                <p className="mt-0.5 text-xs text-dark/50">In-depth guide covering every aspect of the trek.</p>
+              </div>
+            </Link>
+            <Link href="/guides/what-to-pack-gorilla-trekking" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">What to Pack for Gorilla Trekking</p>
+                <p className="mt-0.5 text-xs text-dark/50">The definitive packing list — what you need, what to leave behind.</p>
+              </div>
+            </Link>
+            <Link href="/guides/how-difficult-is-gorilla-trekking" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">How Difficult Is Gorilla Trekking?</p>
+                <p className="mt-0.5 text-xs text-dark/50">Fitness requirements, terrain, and what to realistically expect.</p>
+              </div>
+            </Link>
+          </div>
         </div>
       </InfoPageLayout>
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
   title: 'Rushaga Sector Lodges — Most Gorilla Families in Bwindi',
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Rushaga gorilla trekking',
     'Rushaga gorilla families',
   ],
+  openGraph: {
+    title: 'Rushaga Sector Lodges — Most Gorilla Families in Bwindi',
+    description: 'Discover lodges in Bwindi\'s Rushaga sector, home to the highest number of habituated gorilla families and best permit availability.',
+    url: `${siteConfig.url}/about-bwindi/rushaga-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Rushaga Sector Lodges — Most Gorilla Families in Bwindi' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Rushaga Sector Lodges — Most Gorilla Families in Bwindi',
+    description: 'Discover lodges in Bwindi\'s Rushaga sector, home to the highest number of habituated gorilla families and best permit availability.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/rushaga-lodges` },
 };
 
 const jsonLd = {
@@ -178,6 +194,33 @@ export default function RushagaLodgesPage() {
               Rushaga is approximately 1.5 to 2 hours by road from Lake Bunyonyi. Many travellers combine gorilla trekking with a lakeside stay — it is one of the most beautiful and relaxing spots in south-western Uganda.
             </p>
           </details>
+        </div>
+
+        <div className="not-prose mt-10 border-t border-sand/40 pt-8">
+          <h2 className="font-serif text-xl font-semibold text-forest mb-5">Further Reading</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+                        <Link href="/guides/rushaga-vs-buhoma-vs-ruhija-vs-nkuringo" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Rushaga vs Buhoma vs Ruhija vs Nkuringo</p>
+                <p className="mt-0.5 text-xs text-dark/50">Why Rushaga has the most gorilla families — sector comparison.</p>
+              </div>
+            </Link>
+            <Link href="/guides/gorilla-trekking-cost-uganda" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">How Much Does Gorilla Trekking Cost in Uganda?</p>
+                <p className="mt-0.5 text-xs text-dark/50">Full cost breakdown including Rushaga-specific options.</p>
+              </div>
+            </Link>
+            <Link href="/guides/complete-guide-gorilla-trekking-bwindi" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Complete Guide to Gorilla Trekking in Bwindi</p>
+                <p className="mt-0.5 text-xs text-dark/50">Everything you need to know before your trek.</p>
+              </div>
+            </Link>
+          </div>
         </div>
       </InfoPageLayout>
     </>

@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Family Lodges in Bwindi — Best Accommodation for Families with Children',
+  title: 'Family Lodges in Bwindi — Kids & Gorilla Treks',
   description:
     'Discover family-friendly lodges near Bwindi Impenetrable National Park. Learn about age requirements for gorilla trekking, alternative activities for children, and the best lodges for family safaris.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'kid-friendly Bwindi lodges',
     'gorilla trekking age requirement',
   ],
+  openGraph: {
+    title: 'Family Lodges in Bwindi — Kids & Gorilla Treks',
+    description: 'Discover family-friendly lodges near Bwindi Impenetrable National Park. Learn about age requirements for gorilla trekking, alternative activities for children, and the best lodges for family safaris.',
+    url: `${siteConfig.url}/about-bwindi/family-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Family Lodges in Bwindi — Kids & Gorilla Treks' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Family Lodges in Bwindi — Kids & Gorilla Treks',
+    description: 'Discover family-friendly lodges near Bwindi Impenetrable National Park. Learn about age requirements for gorilla trekking, alternative activities for children, and the best lodges for family safaris.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/family-lodges` },
 };
 
 const jsonLd = {

@@ -230,6 +230,9 @@ export default function TravelInfoPage() {
                 </li>
               </ul>
             </div>
+            <p className="mt-6 leading-relaxed text-dark/80">
+              For a full month-by-month breakdown including permit availability and lodge pricing by season, read our <Link href="/guides/best-time-to-visit-uganda" className="text-safari hover:underline font-medium">complete guide to the best time to visit Uganda</Link>. For Bwindi-specific weather and trail conditions, see the <Link href="/about-bwindi/best-time-to-visit" className="text-safari hover:underline font-medium">Bwindi seasonal guide</Link>.
+            </p>
           </section>
 
           {/* 3. Gorilla Permits */}
@@ -288,6 +291,9 @@ export default function TravelInfoPage() {
                 </li>
               </ul>
             </div>
+            <p className="mt-6 leading-relaxed text-dark/80">
+              Our dedicated <Link href="/about-bwindi/gorilla-permits" className="text-safari hover:underline font-medium">gorilla permits guide</Link> covers the full booking process, all price categories, and the Gorilla Habituation Experience ($1,500). Once you have your permit, use our <Link href="/lodges" className="text-safari hover:underline font-medium">lodge directory</Link> to find accommodation in the right sector.
+            </p>
           </section>
 
           {/* 4. What to Pack */}

@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Ruhija Sector Lodges — High-Altitude Gorilla Trekking and Birding',
+  title: 'Ruhija Lodges — Gorilla Trekking & Birding',
   description:
     'Discover lodges in Bwindi\'s Ruhija sector, the highest-altitude and least-visited gorilla trekking area. Ideal for birders seeking the rare African Green Broadbill.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'African Green Broadbill',
     'Ruhija gorilla trekking',
   ],
+  openGraph: {
+    title: 'Ruhija Lodges — Gorilla Trekking & Birding',
+    description: 'Discover lodges in Bwindi\'s Ruhija sector, the highest-altitude and least-visited gorilla trekking area. Ideal for birders seeking the rare African Green Broadbill.',
+    url: `${siteConfig.url}/about-bwindi/ruhija-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Ruhija Lodges — Gorilla Trekking & Birding' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Ruhija Lodges — Gorilla Trekking & Birding',
+    description: 'Discover lodges in Bwindi\'s Ruhija sector, the highest-altitude and least-visited gorilla trekking area. Ideal for birders seeking the rare African Green Broadbill.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/ruhija-lodges` },
 };
 
 const jsonLd = {
@@ -80,7 +96,10 @@ export default function RuhijaLodgesPage() {
 
         <h2>About Ruhija Sector</h2>
         <p>
-          Ruhija occupies the highest part of Bwindi Impenetrable National Park. The landscape is a mosaic of montane forest, bamboo zones, and open ridges that offer long views across the park canopy. Temperatures are noticeably cooler than in lower sectors — expect daytime highs of 15 to 20 degrees Celsius and chilly evenings that may dip to 5 to 10 degrees.
+          Ruhija occupies the highest part of Bwindi Impenetrable National Park and sits along the edge of the Albertine Rift — the western branch of the Great Rift Valley that separates Uganda from the Democratic Republic of Congo. This geological boundary is one of the world&apos;s great biodiversity hotspots, and Ruhija&apos;s position at the rift escarpment is a key reason why the sector supports such a concentration of rare Albertine Rift endemic species. The Virunga volcano chain, shared between Uganda, Rwanda, and the DRC, is home to the other mountain gorilla population, the Virunga Massif, and on clear days Ruhija offers distant views toward this same volcanic landscape.
+        </p>
+        <p>
+          The landscape is a mosaic of montane forest, bamboo zones, and open ridges that offer long views across the park canopy. Temperatures are noticeably cooler than in lower sectors — expect daytime highs of 15 to 20 degrees Celsius and chilly evenings that may dip to 5 to 10 degrees.
         </p>
         <p>
           The sector has two habituated gorilla families — Bitukura and Oruzogo — both named after features of their forest territory. Treks from Ruhija follow trails through dense bamboo and montane forest, and while the altitude adds a physical element, the terrain is not as steep as Nkuringo. Treks typically take three to six hours.

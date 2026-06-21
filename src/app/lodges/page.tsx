@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import LodgesDirectory from '@/components/LodgesDirectory';
 import { siteConfig } from '@/data/site-config';
+import { fetchAllLodgeImages } from '@/lib/supabase-images';
 
 export const metadata: Metadata = {
   title: 'Our Lodges — Find Your Perfect Bwindi Accommodation',
@@ -56,7 +57,9 @@ const jsonLd = {
   },
 };
 
-export default function LodgesPage() {
+export default async function LodgesPage() {
+  const imageOverrides = await fetchAllLodgeImages();
+
   return (
     <>
       {/* JSON-LD */}
@@ -96,8 +99,32 @@ export default function LodgesPage() {
         </div>
       </section>
 
+      {/* Editorial intro */}
+      <section className="mx-auto max-w-4xl px-4 pt-12 pb-4 sm:px-6 lg:px-8">
+        <p className="text-lg leading-relaxed text-dark/80">
+          Bwindi&apos;s 23 lodges span four distinct trekking sectors — Buhoma, Rushaga, Nkuringo, and Ruhija — and every budget tier from community guesthouses to world-class tented camps. The single most important factor when choosing a lodge is <strong>matching it to your gorilla permit sector</strong>: the trek briefing starts at 7:30 a.m., so an unnecessary cross-sector transfer means a very early start on your most important morning.
+        </p>
+        <div className="mt-6 grid gap-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { sector: 'Buhoma', href: '/about-bwindi/buhoma-lodges', note: 'Most accessible · widest lodge range' },
+            { sector: 'Rushaga', href: '/about-bwindi/rushaga-lodges', note: 'Most gorilla families · best availability' },
+            { sector: 'Nkuringo', href: '/about-bwindi/nkuringo-lodges', note: 'Dramatic views · challenging terrain' },
+            { sector: 'Ruhija', href: '/about-bwindi/ruhija-lodges', note: 'Highest altitude · world-class birding' },
+          ].map(({ sector, href, note }) => (
+            <Link
+              key={sector}
+              href={href}
+              className="group rounded-lg border border-sand/60 bg-cream p-4 transition-all hover:border-safari/40 hover:shadow-sm"
+            >
+              <p className="font-serif font-semibold text-forest group-hover:text-safari">{sector}</p>
+              <p className="mt-1 text-xs text-dark/55">{note}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       {/* Directory */}
-      <LodgesDirectory />
+      <LodgesDirectory imageOverrides={imageOverrides} />
     </>
   );
 }

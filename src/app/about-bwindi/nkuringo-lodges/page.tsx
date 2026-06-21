@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
 import { lodges } from '@/data/lodges';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Nkuringo Sector Lodges — Stunning Views and Adventurous Gorilla Treks',
+  title: 'Nkuringo Lodges — Bwindi Gorilla Trekking',
   description:
     'Explore lodges in Bwindi\'s Nkuringo sector, known for dramatic volcano views and challenging gorilla trekking terrain. Find luxury and midrange accommodation on the Nkuringo ridge.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Nkuringo gorilla trekking',
     'Virunga views Bwindi',
   ],
+  openGraph: {
+    title: 'Nkuringo Lodges — Bwindi Gorilla Trekking',
+    description: 'Explore lodges in Bwindi\'s Nkuringo sector, known for dramatic volcano views and challenging gorilla trekking terrain. Find luxury and midrange accommodation on the Nkuringo ridge.',
+    url: `${siteConfig.url}/about-bwindi/nkuringo-lodges`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Nkuringo Lodges — Bwindi Gorilla Trekking' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Nkuringo Lodges — Bwindi Gorilla Trekking',
+    description: 'Explore lodges in Bwindi\'s Nkuringo sector, known for dramatic volcano views and challenging gorilla trekking terrain. Find luxury and midrange accommodation on the Nkuringo ridge.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/nkuringo-lodges` },
 };
 
 const jsonLd = {

@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Bwindi Gorilla Permits — Prices, Booking, and Availability Guide',
+  title: 'Gorilla Permits Bwindi — Prices & Booking 2026',
   description:
     'Complete guide to Uganda gorilla trekking permits. Current prices ($800 foreign non-resident), how to book through UWA or tour operators, availability tips, and cancellation policies.',
   keywords: [
@@ -13,6 +14,21 @@ export const metadata: Metadata = {
     'UWA gorilla permit',
     'gorilla trekking permit cost',
   ],
+  openGraph: {
+    title: 'Gorilla Permits Bwindi — Prices & Booking 2026',
+    description: 'Complete guide to Uganda gorilla trekking permits. Current prices ($800 foreign non-resident), how to book through UWA or tour operators, availability tips, and cancellation policies.',
+    url: `${siteConfig.url}/about-bwindi/gorilla-permits`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Gorilla Permits Bwindi — Prices & Booking 2026' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Gorilla Permits Bwindi — Prices & Booking 2026',
+    description: 'Complete guide to Uganda gorilla trekking permits. Current prices ($800 foreign non-resident), how to book through UWA or tour operators, availability tips, and cancellation policies.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/gorilla-permits` },
 };
 
 const jsonLd = {
@@ -181,6 +197,37 @@ export default function GorillaPermitsPage() {
           <li><strong>Consider travel insurance.</strong> A policy that covers trip cancellation can protect your permit investment if unexpected circumstances arise.</li>
         </ol>
 
+        <h2>Gorilla Habituation Experience</h2>
+        <p>
+          The Gorilla Habituation Experience (GHE) is a premium alternative to the standard gorilla trek. Instead of spending one hour with an already-habituated family, you join a UWA habituation team working with a semi-wild gorilla group that is still being accustomed to human presence. The experience lasts up to four hours, offering far more time in the presence of gorillas and a rare glimpse into the habituation process itself.
+        </p>
+        <div className="not-prose my-6 rounded-xl border border-sand/50 bg-cream/40 p-5">
+          <div className="space-y-3">
+            <div className="flex items-center justify-between border-b border-sand/30 pb-3">
+              <div>
+                <p className="font-medium text-forest">GHE Permit — Foreign Non-Resident</p>
+                <p className="text-xs text-dark/60">Up to 4 hours with a semi-habituated gorilla group</p>
+              </div>
+              <p className="font-serif text-2xl font-bold text-forest">$1,500</p>
+            </div>
+            <div className="flex items-center justify-between">
+              <div>
+                <p className="font-medium text-forest">GHE Permit — East African Citizen</p>
+              </div>
+              <p className="font-serif text-2xl font-bold text-forest">UGX 750,000</p>
+            </div>
+          </div>
+        </div>
+        <p>
+          The GHE is currently available only in the <Link href="/about-bwindi/rushaga-lodges">Rushaga sector</Link> with two groups: Bikingi and Bushaho. Permits are limited to four people per group per day. Book well in advance — GHE slots sell out quickly due to limited availability and high demand from repeat gorilla trekkers and wildlife photographers.
+        </p>
+        <ul>
+          <li><strong>Duration:</strong> Up to four hours with the gorilla group (vs. one hour for a standard trek).</li>
+          <li><strong>Group size:</strong> Maximum four visitors (vs. eight for a standard trek).</li>
+          <li><strong>Location:</strong> Rushaga sector only.</li>
+          <li><strong>What makes it special:</strong> You observe both the gorillas and the habituation team at work, experiencing a side of conservation rarely seen by tourists. The gorillas behave more freely and naturally than in a fully habituated group.</li>
+        </ul>
+
         <div className="not-prose my-8 rounded-xl bg-sand/30 p-6">
           <h3 className="mb-3 font-serif text-lg font-semibold text-forest">Permit Comparison: Uganda vs. Rwanda</h3>
           <div className="grid gap-4 text-sm sm:grid-cols-2">
@@ -239,6 +286,33 @@ export default function GorillaPermitsPage() {
               If you show symptoms of cold, flu, or other illness, rangers may ask you not to trek to protect the gorillas from disease. A medical certificate can help support a permit date change. Contact UWA or your operator as soon as possible.
             </p>
           </details>
+        </div>
+
+        <div className="not-prose mt-10 border-t border-sand/40 pt-8">
+          <h2 className="font-serif text-xl font-semibold text-forest mb-5">Further Reading</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+                        <Link href="/guides/gorilla-trekking-cost-uganda" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">How Much Does Gorilla Trekking Cost in Uganda?</p>
+                <p className="mt-0.5 text-xs text-dark/50">Full cost breakdown — permits, lodges, transport, and tips.</p>
+              </div>
+            </Link>
+            <Link href="/guides/complete-guide-gorilla-trekking-bwindi" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">Complete Guide to Gorilla Trekking in Bwindi</p>
+                <p className="mt-0.5 text-xs text-dark/50">Everything you need to know before your trek.</p>
+              </div>
+            </Link>
+            <Link href="/guides/what-happens-gorilla-trekking-day" className="group flex gap-3 rounded-xl border border-sand/60 bg-cream/60 p-4 transition-all hover:border-safari/40 hover:shadow-sm">
+              <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-safari" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+              <div>
+                <p className="font-medium text-forest text-sm group-hover:text-safari transition-colors">What Happens During a Gorilla Trekking Day?</p>
+                <p className="mt-0.5 text-xs text-dark/50">Hour-by-hour breakdown from briefing to encounter.</p>
+              </div>
+            </Link>
+          </div>
         </div>
       </InfoPageLayout>
     </>

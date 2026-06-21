@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import InfoPageLayout from '@/components/InfoPageLayout';
+import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'Uganda Safari and Gorilla Trekking — Itineraries and Planning Guide',
+  title: 'Uganda Safari — Gorilla Trekking Itineraries',
   description:
     'Plan a Uganda safari combining gorilla trekking in Bwindi with Queen Elizabeth NP, Kibale chimpanzees, and Lake Bunyonyi. Sample 7-day and 10-day itineraries included.',
   keywords: [
@@ -14,6 +15,21 @@ export const metadata: Metadata = {
     'Queen Elizabeth National Park',
     'Kibale chimpanzee tracking',
   ],
+  openGraph: {
+    title: 'Uganda Safari — Gorilla Trekking Itineraries',
+    description: 'Plan a Uganda safari combining gorilla trekking in Bwindi with Queen Elizabeth NP, Kibale chimpanzees, and Lake Bunyonyi. Sample 7-day and 10-day itineraries included.',
+    url: `${siteConfig.url}/about-bwindi/uganda-safari`,
+    siteName: siteConfig.name,
+    images: [{ url: '/images/og-image.jpg', width: 1200, height: 630, alt: 'Uganda Safari — Gorilla Trekking Itineraries' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Uganda Safari — Gorilla Trekking Itineraries',
+    description: 'Plan a Uganda safari combining gorilla trekking in Bwindi with Queen Elizabeth NP, Kibale chimpanzees, and Lake Bunyonyi. Sample 7-day and 10-day itineraries included.',
+    images: ['/images/og-image.jpg'],
+  },
+  alternates: { canonical: `${siteConfig.url}/about-bwindi/uganda-safari` },
 };
 
 const jsonLd = {

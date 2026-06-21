@@ -3,12 +3,12 @@ import Link from 'next/link';
 import { siteConfig } from '@/data/site-config';
 
 export const metadata: Metadata = {
-  title: 'About Us',
+  title: 'About Bwindi Lodges — Independent Travel Guide',
   description:
     'Bwindi Lodges is an independent travel information platform helping visitors find the right lodge around Bwindi Impenetrable National Park, Uganda.',
   alternates: { canonical: `${siteConfig.url}/about` },
   openGraph: {
-    title: 'About Us | Bwindi Lodges',
+    title: 'About Bwindi Lodges — Independent Travel Guide',
     description:
       'Bwindi Lodges is an independent travel information platform helping visitors find the right lodge around Bwindi Impenetrable National Park, Uganda.',
     url: `${siteConfig.url}/about`,

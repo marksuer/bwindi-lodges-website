@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 const PLACEHOLDER = '/images/placeholder.svg';
 
@@ -12,9 +12,18 @@ interface FallbackImageProps {
 
 export default function FallbackImage({ src, alt, className }: FallbackImageProps) {
   const [imgSrc, setImgSrc] = useState(src || PLACEHOLDER);
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) {
+      setImgSrc(PLACEHOLDER);
+    }
+  }, []);
 
   return (
     <img
+      ref={imgRef}
       src={imgSrc}
       alt={alt}
       className={className}

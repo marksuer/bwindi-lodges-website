@@ -3,6 +3,7 @@ import Link from 'next/link';
 const quickLinks = [
   { href: '/', label: 'Home' },
   { href: '/lodges', label: 'Lodges' },
+  { href: '/guides', label: 'Guides' },
   { href: '/experiences', label: 'Experiences' },
   { href: '/about-bwindi', label: 'About Bwindi' },
   { href: '/travel-info', label: 'Travel Info' },
@@ -217,7 +218,7 @@ export default function Footer() {
       <div className="border-t border-cream/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-6 sm:flex-row sm:px-6 lg:px-8">
           <p className="text-xs text-cream/50">
-            &copy; 2024 Bwindi Lodges. All rights reserved.
+            &copy; 2025 Bwindi Lodges. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link

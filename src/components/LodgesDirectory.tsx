@@ -4,6 +4,7 @@ import { useState, useCallback, useMemo } from 'react';
 import { lodges } from '@/data/lodges';
 import LodgeFilters, { type FilterState } from '@/components/LodgeFilters';
 import LodgeCard from '@/components/LodgeCard';
+import type { LodgeImageData } from '@/lib/supabase-images';
 
 const budgetOrder: Record<string, number> = {
   Luxury: 3,
@@ -11,7 +12,7 @@ const budgetOrder: Record<string, number> = {
   Budget: 1,
 };
 
-export default function LodgesDirectory() {
+export default function LodgesDirectory({ imageOverrides = {} }: { imageOverrides?: Record<string, LodgeImageData> }) {
   const [filters, setFilters] = useState<FilterState>({
     sector: 'All',
     budget: 'All',
@@ -63,7 +64,11 @@ export default function LodgesDirectory() {
       {filtered.length > 0 ? (
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:gap-8">
           {filtered.map((lodge) => (
-            <LodgeCard key={lodge.slug} lodge={lodge} />
+            <LodgeCard
+              key={lodge.slug}
+              lodge={lodge}
+              overrideImage={imageOverrides[lodge.slug]?.image}
+            />
           ))}
         </div>
       ) : (
